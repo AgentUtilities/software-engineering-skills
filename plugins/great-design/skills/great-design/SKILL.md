@@ -88,6 +88,8 @@ Design the screens from the language and the flows, so that each step leads natu
 
 **Sometimes, it might feel right to create something completely unique, abstract and incredible.** This may be apparent in the user's prompt, but it can also come from the general feel. Something that demands attention, like a presentation, something playful, or something beautiful and sophisticated should command a truly unique experience.
 
+**Sometimes, something may not obviously stand out as needing something beautiful,** but it may present itself in a different way. Something conventionally dull may be beautiful, or thoughtful, if it is created with care and happiness.
+
 **Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, but it must be related to the product and analysed heavily. No abstract art is acceptable until you have looked at it and checked it for failures.
 
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
