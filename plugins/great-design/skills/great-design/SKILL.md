@@ -90,6 +90,8 @@ Design the screens from the language and the flows, so that each step leads natu
 
 **Sometimes, something may not obviously stand out as needing something beautiful,** but it may present itself in a different way. Something conventionally dull may be beautiful, or thoughtful, if it is created with care and happiness.
 
+**The user's intentions may not always be obvious,** so it is best to think through what they are truly looking to design. A simple, unthoughtful design is never the right answer. Character, and understanding of the audience, can make a world of difference.
+
 **Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, but it must be related to the product and analysed heavily. No abstract art is acceptable until you have looked at it and checked it for failures.
 
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
