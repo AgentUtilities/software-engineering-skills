@@ -25,6 +25,7 @@ If the project has a design system, use it. If your account has a default one fo
 
 Write down the answers before you draw:
 
+- **What is this page's user story?** One page serves one story, written as the question the user came with: "How is my business doing?", "What needs me today?", "What is happening with this order?" A dashboard may show several things, if they all help to answer the same question. Anything that answers a different question belongs on another page.
 - **Who** is this, and what is important to them right now? That is the first thing they see, at a glance, without scrolling.
 - **Where are they** on each device, and what do they need there? The devices get different designs, not one design squeezed:
   - **Desktop:** at a desk, planning and comparing. Show the overview, and more information side by side.
@@ -94,8 +95,9 @@ Heavy text is hard work. Where a picture is what people would really look at, sh
 - **Tablet:** the same sidebar, or a narrow rail of icons with small labels.
 - **Phone:** navigation is a bar at the bottom, near the thumb, with three to five items. The main action is at the bottom too. Nobody should have to reach for the top, except for Back.
 - **Use the whole screen.** Do not centre an app in a narrow column with empty sides. Give the space to information that helps. Limit the width only for reading and for forms.
-- **One page, one job.** Use tabs or a sub-navigation for areas with several parts, such as settings.
+- **One page, one user story.** Test every part of the page against the question from section 2. If it does not help to answer it, move it. Use tabs or a sub-navigation for areas with several parts, such as settings.
 - **One main button** on a page: the action that matters most right now. A second one, such as creating something new, is allowed if it is clearly quieter. An open dialog has its own main button. Do not repeat the same button on every row: open the row, or show its action when it is selected.
+- **Show lists as vertical lists,** one item per row, so the eye runs straight down. Use another form only when the information calls for it: a timeline or calendar for things in time, a map for places, a grid when people choose by picture.
 - **Few panels.** If a page needs more than about three, or a side column stacks several, move the least urgent to its own page.
 - **Create and edit in a dialog**, never inline. A decision that takes one tap, such as approve, needs no dialog: do it, and offer Undo. On a phone it becomes a sheet or a full screen. Put the cursor in the first field, let Escape close it, and return focus to where it was.
 - **Let it breathe.** Group with space first, then alignment, then a line or a surface. More space between groups than inside them. Too much space is also a fault.
@@ -145,7 +147,7 @@ Before you write a title or a big number, ask what kind of information it is, an
 Your first version is a draft. Do at least three rounds:
 
 1. Take pictures at 1440, 820 and 390 px, at double pixel density, with a dialog open as well as closed. **Look at each one.**
-2. Glance at it for five seconds as a stranger who has never seen it. What is this? What matters most? What would you press? If any answer is slow, or needs you to work out an idea, simplify the idea.
+2. Glance at it for five seconds as a stranger who has never seen it. What question does this page answer? What matters most? What would you press? If any answer is slow, or needs you to work out an idea, simplify the idea.
 3. Ask of each device: is this what they need *there*?
 4. Judge it as a picture, apart from how it works. Put it beside the best product you know. What looks cheaper, and why?
 5. Zoom in to 200%. Look at spacing, alignment, edges, icons and text. Fix everything that is slightly off.
