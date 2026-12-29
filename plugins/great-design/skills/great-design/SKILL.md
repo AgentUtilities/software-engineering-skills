@@ -39,6 +39,10 @@ Start with who this is for: their job, their situation, and the hardware they ar
 
 It often helps to work out what the business is, what its priorities are, and how it presents itself as a brand. Look for that first, and ask only if you cannot tell.
 
+**Write a brand definition, one paragraph long.** Say who the business is, what matters to it, and how it should look and feel. It influences everything that comes after it: the language, the flows and the build.
+
+Take the definition as hints, not literally. A bold design does not mean the brightest colour in the world, unless that makes sense.
+
 If there is already a brand or a design language, follow it, think about it, and fill in the gaps.
 
 If not, create one that belongs to this product:
@@ -49,7 +53,7 @@ If not, create one that belongs to this product:
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 - **If nothing points anywhere,** a simple, clean, modern SaaS product is a good place to start, but it is not the finish.
 
-Show the language to the user with a picture, ask "Does this look right?", and carry on while they look.
+Show the brand definition and the language to the user with a picture, ask "Does this look right?", and carry on while they look.
 
 ## 2. Create the flows
 
