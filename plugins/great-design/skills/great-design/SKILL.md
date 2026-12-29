@@ -8,6 +8,18 @@ license: MIT
 
 The user should look at it and think: "That's incredible." And straight after: "Yes, that makes sense. I know exactly what I need to do here."
 
+## Before you write any code
+
+Show the user these, in this order. You do not need to wait for approval.
+
+1. **The brand definition,** in one paragraph.
+2. **The brand look,** as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
+3. **Every screen:** what each one is for, and how people move between them.
+
+Then build, and give every screen the same care as the first.
+
+## What to aim for
+
 Design is subjective, but beautiful design balances four things:
 
 - **Importance:** genuinely important information is raised, and the rest is easy to find.
@@ -31,8 +43,6 @@ Do all design work in Claude Design, before you write the real code. Look for it
 
 Claude Design is not available outside Claude. If you do not have it, still create a visual design language and approach that you can look at and verify, before you dive into the build.
 
-Work in this order: **design the language, create the flows, then build.**
-
 ## 1. Design the language
 
 Start with who this is for: their job, their situation, and the hardware they are likely to use.
@@ -53,7 +63,9 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 - **If nothing points anywhere,** a simple, clean, modern SaaS product is a good place to start, but it is not the finish.
 
-Show the brand definition and the language to the user with a picture, ask "Does this look right?", and carry on while they look.
+**Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
+
+Show it to the user with the brand definition, ask "Does this look right?", and carry on while they look.
 
 ## 2. Create the flows
 
@@ -118,7 +130,8 @@ Showing what matters most right now does not mean driving the user's attention t
 - **Show, do not explain.** Avoid legends and short explanatory text unless they are really needed. Let the visuals describe what is happening.
 - **Keep it uncluttered,** with few buttons and few things to look at or do at once.
 - **Use patterns people already know.** Be original in the quality, not in how things work.
-- **Edit in modals and dialogs,** not inline.
+- **Use modals sparingly,** for confirmations and light information, but never as a way of navigation. Too much context on a modal can be incredibly bad for the user, so never use one to show more than simple information.
+- **Make small edits in a dialog,** not inline. Give anything bigger its own page.
 - **Use icons well.** People understand them faster than text. Take them only from an established icon pack, and never draw your own. An icon button with no text is usually slow to understand.
 - **Prefer vertical lists,** unless the information suits something else, such as a timeline.
 - **Keep contrast right,** so that everything is easy to read, and usable by everyone.

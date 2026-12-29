@@ -6,7 +6,7 @@ Interfaces that are beautiful, clear and a delight to use, made for one job, and
 
 It gives your agent direction and taste, not a template:
 
-1. **Designs the language:** a look that belongs to the product and its industry, or continues the one you have. It takes inspiration from the best work, and never copies.
+1. **Designs the language:** a look that belongs to the product and its industry, or follows the guideline you provide. It takes inspiration from the best work, and never copies.
 2. **Creates the flows:** the key journeys, with their good outcomes, blockers and exits.
 3. **Builds** the screens from both, in Claude Design first, then for real.
 
