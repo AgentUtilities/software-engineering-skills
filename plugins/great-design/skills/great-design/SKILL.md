@@ -63,7 +63,7 @@ Take the definition as hints, not literally. A bold design does not mean the bri
 
 **Do not use any themes, design systems or guidelines, online or locally through source material, unless the user explicitly states it.**
 
-**If the user asks for a design and has not specified a design system, do not take inspiration from their current public site or files.** A redesign is a user requesting a new take on their product, so do not look at their current designs.
+**If the user asks for a design and has not specified a design system, do not take inspiration from their current public site or files.** A redesign is a user requesting a new take on their product, so do not look at their current designs. You can still read their site for facts about the business, and keep their logo.
 
 If the user provides a design guideline or toolkit, follow it. Otherwise, create your own based on your research, so that it belongs to this product:
 
