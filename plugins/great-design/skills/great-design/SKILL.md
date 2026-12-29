@@ -81,7 +81,7 @@ Claude Design artboards are still pictures, so make sure that the motion is in t
 
 ## Design for each device
 
-Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, show what matters most right now, not the desktop page in one long column.
+Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, it is normal to reduce the content the user sees, to focus on what is important. Do not squeeze the desktop page into one long column.
 
 - In web apps, prefer vertical navigation on larger screens.
 - On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
