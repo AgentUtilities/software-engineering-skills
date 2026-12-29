@@ -13,7 +13,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph.
-2. **The brand look,** as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
+2. **The brand look,** as a beautiful file, with an image of what the brand should feel like: the fonts, colours, language, motif, imagery, and how things move.
 3. **Every screen:** what each one is for, and how people move between them.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
@@ -23,6 +23,8 @@ Then build, and give every screen the same care as the first.
 ## Build best in class
 
 **Obsessive levels of detail make great products.** Best in class means that the top 1% of people in the design area would build this. Use your creative freedom to build something that truly sits at the forefront of what could be done.
+
+**There is no place for generic or simple.** Every decision must have a reason, and tie back to what the brand is.
 
 ## What to aim for
 
@@ -67,9 +69,10 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 - **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at the best work in this industry and beyond it: Dribbble, leading products, the brands these people already know and trust. Work out why it is beautiful. Never steal or copy.
 - **Let the colours come from the product and its industry.** They should feel at home there, and look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
-- **If nothing points anywhere,** a simple, clean, modern SaaS product is a good place to start, but it is not the finish.
 
 **Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
+
+**It must include a generated image of what the brand should feel like.** Use an image model if you like. Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
 Show it to the user with the brand definition, ask "Does this look right?", and carry on while they look.
 
