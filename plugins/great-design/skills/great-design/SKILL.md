@@ -23,7 +23,7 @@ This is direction, not a recipe. It does not tell you what the design looks like
 
 You are working for the user. If you need to ask something, ask it at the start. If not, continue until the work is finished, unless they ask you to stop.
 
-Make questions as easy as possible to answer, without typing if you can: a few clear options to pick from, with your recommendation first. In Claude Code, use the question tool.
+If the answer is obvious, do not ask. When you do ask, always give the user some options, and make them really different from each other. Make it as easy as possible to answer without typing, and put your recommendation first. In Claude Code, use the question tool.
 
 ## Always use Claude Design
 
@@ -36,6 +36,8 @@ Work in this order: **design the language, create the flows, then build.**
 ## 1. Design the language
 
 Start with who this is for: their job, their situation, and the hardware they are likely to use.
+
+It often helps to work out what the business is, what its priorities are, and how it presents itself as a brand. Look for that first, and ask only if you cannot tell.
 
 If there is already a brand or a design language, follow it, think about it, and fill in the gaps.
 
