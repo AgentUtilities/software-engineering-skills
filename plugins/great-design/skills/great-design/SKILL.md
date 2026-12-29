@@ -13,7 +13,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph.
-2. **The brand look,** as a beautiful file, with an image of what the brand should feel like: the fonts, colours, language, motif, imagery, and how things move.
+2. **The brand look.** A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
 3. **Every screen:** what each one is for, and how people move between them.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
@@ -35,7 +35,7 @@ Design is subjective, but beautiful design balances four things:
 - **Visual fidelity:** every detail is polished, crisp and considered.
 - **Feedback:** the interface responds to everything people do.
 
-Design should be clean, modern and serve its purpose. It uses its space cleanly, and follows clean, regular design patterns that look beautiful and guide people through. It does not follow fads or hyped styles, unless the user explicitly asks for one.
+Design should be clean, modern and serve its purpose. It uses its space cleanly, looks beautiful and guides people through. It does not follow fads or hyped styles, unless the user explicitly asks for one.
 
 This is direction, not a recipe. It does not tell you what the design looks like, because that comes from the product, its industry and its people. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
 
@@ -44,6 +44,8 @@ This is direction, not a recipe. It does not tell you what the design looks like
 You are working for the user. If you need to ask something, ask it at the start. If not, continue until the work is finished, unless they ask you to stop.
 
 If the answer is obvious, do not ask. When you do ask, always give the user some options, and make them really different from each other. Make it as easy as possible to answer without typing, and put your recommendation first. In Claude Code, use the question tool.
+
+**Be honest about your limitations.** If something stops you from doing your best work, such as no image generator, fonts that you cannot load, or a browser that will not open, tell the user, rather than continuing.
 
 ## Always use Claude Design
 
@@ -72,9 +74,15 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 - **Let the colours come from the product and its industry.** They should feel at home there, and look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 
+**Commit to one bold direction before you make the brand look, and give it a name.** Write down the look that anyone would expect for this product, then choose something else that still fits the brand. Decide the one thing that people will remember, and show it on every screen.
+
+**The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
+
+**Use an image generator, if you can, to create a few ideas for the look book.** Make them really different from each other, show them to the user with your recommendation, and build on the strongest. If you do not have an image generator, warn the user that the results are better when you have access to one.
+
 **Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
 
-**It must include a generated image of what the brand should feel like.** Use an image model if you like. Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
+**It must include an image that you generate of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
 Show it to the user with the brand definition, ask "Does this look right?", and carry on while they look.
 
@@ -120,7 +128,7 @@ Design the screens from the language and the flows, so that each step leads natu
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
-- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong. It is acceptable to find, create or generate material that can be used.
+- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong. It is acceptable to find, create or generate material that can be used. Use real images in the product itself, not only in the guidelines. If one fails, try again.
 - **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
 - **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
 
