@@ -78,6 +78,8 @@ Design the screens from the language and the flows, so that each step leads natu
 
 **Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Keep it familiar to use, and go further with the composition, type, imagery and detail, until it could only belong to this product.
 
+**Some designs may make you want to think outside the box.** If the user has not given you a clear outline of what the page does, have a bit of fun and try something different. That does not mean chaos. Explore what the page's questions really mean, and how you could answer them in novel, interesting ways that make the user say "That's awesome, that helps me." Equally, the design may not need it.
+
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
