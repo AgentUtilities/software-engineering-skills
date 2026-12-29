@@ -1,12 +1,14 @@
 ---
 name: great-design
-description: Design and build interfaces that are beautiful, calm and clear. Use whenever you create, change, restyle or review anything a person will look at or click, such as a page, screen, component, dashboard, form, settings, landing page, web app or prototype, even if the user does not mention design.
+description: Design and build interfaces that are beautiful, clear and a delight to use. Use whenever you create, change, restyle or review anything a person will look at or click, such as a page, screen, component, dashboard, form, settings, landing page, web app or prototype, even if the user does not mention design.
 license: MIT
 ---
 
 # Great design
 
-Someone opens the page and thinks: "That is beautiful. And I know exactly what to do." It needs both halves. A clear page that looks plain is not finished, and neither is a handsome page that makes people think.
+Someone opens the page and thinks: "That is beautiful. I know exactly what to do. And I want to play with it." It needs all three. Clear but plain is not finished. Neither is handsome but confusing, or correct but lifeless.
+
+Simple is where you start, not the standard you stop at. The standard is thoughtful, polished, and made for exactly this job.
 
 ## 1. Always use Claude Design
 
@@ -14,7 +16,7 @@ Do design work in Claude Design, before you write the real code. Look for it in 
 
 1. Start with artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
 2. Give the user the link as soon as there is something on it.
-3. Improve the artboards until they pass section 9. They are HTML, so open their files in a headless browser to take pictures of them.
+3. Improve the artboards until they pass section 10. They are HTML, so open their files in a headless browser to take pictures of them.
 4. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
@@ -28,11 +30,13 @@ Write down the answers before you draw:
   - **Desktop:** at a desk, planning and comparing. Show the overview, and more information side by side.
   - **Tablet:** in between, often in the hand while working. Show the overview, with less detail.
   - **Phone:** on the move, with a minute to spare. Show what needs them now, and let them deal with it. Everything else is one tap away, on its own screen.
+- **What does their day feel like?** Their job, their mood when they open this, the device in their hand, their light and noise. Let that shape the design language: its materials, motifs, density, tone and motion. A kitchen, a trading desk and a nursery should not feel the same.
+- **What is the one moment they will enjoy?** Name a signature interaction: the thing they do most, or the thing that brings most relief, made wonderful to do.
 - **What can go?** Move it to another page, a tab or a dialog, or drop it.
 
 ## 3. Make it beautiful
 
-Calm does not mean bare. If the user gives a brand or a design language, follow it and fill its gaps in the same spirit. If not, choose one of these and commit to it:
+If the user gives a brand or a design language, follow it and fill its gaps in the same spirit. If not, choose one of these and commit to it:
 
 - a polished, modern SaaS product, good enough to sit beside the best ones you know
 - something quieter and more minimal, carried by type, space and the user's colours
@@ -43,7 +47,8 @@ Then get the craft right:
 - **Surfaces:** a soft background with cleaner surfaces on it, fine borders, and gentle shadows only on things that float. One corner radius family.
 - **Rhythm:** one spacing scale. Edges line up across the whole page.
 - **Detail:** avatars, status marks, charts, empty states and selected rows get as much care as the headline.
-- **Character** comes from how this product's own information is arranged and shown, not from decoration.
+- **Tailored:** take a motif from the user's own world, such as a shape, a material, a way of marking things, and carry it through the layout, the components and the motion. If you could swap the logo and sell the design to a different trade, it is not finished.
+- **Depth and variety:** give the page a clear lead, and change the scale and the kind of thing people look at: a photo, a chart, a face, a short line of text. An even grid of similar rows and cards is what makes a page feel flat.
 
 Avoid what looks generated: purple or blue gradients, gradient text, glows, frosted glass, emoji, rows of identical cards with a big number in each.
 
@@ -55,14 +60,24 @@ Avoid what looks generated: purple or blue gradients, gradient text, glows, fros
 - Mostly neutral. Strong colour is for what matters most right now. If two things compete, make one quieter.
 - Never use colour alone. Add an icon, a shape or a word.
 
-## 5. Icons
+## 5. Images and other media
+
+Heavy text is hard work. Where a picture is what people would really look at, show the picture.
+
+- **Use images where the job has them:** a photo of the fault, the product, the place, the dish, the person. Also maps, video stills, audio waveforms, document previews and signatures.
+- **Use placeholder photos while you design,** from a free source. Download them, and look at each one: it must show the right subject, and look as if a real user could have taken it. A wrong or random photo is worse than none.
+- Give photos room and a consistent crop. Keep text off them, or make sure that it stays readable. Write alternative text.
+- Design for a missing, dark or badly cropped photo too.
+- Do not add stock photos as decoration.
+
+## 6. Icons
 
 - **Use only icons from an established pack**, such as Lucide, Phosphor, Tabler or Material Symbols, and one pack per product. Install it, or copy the exact SVG from it.
 - **Never draw your own** icons, pictograms or illustrations. If the pack has no good match, use a word.
 - Use them freely where a picture is quicker than a word: navigation, status, types of thing, actions.
 - Give an icon a short label, unless everybody knows it, such as search, close or more.
 
-## 6. Layout and navigation
+## 7. Layout and navigation
 
 - **Web apps on desktop:** navigation goes down the left side, not across the top. Icon and label for each item.
 - **Tablet:** the same sidebar, or a narrow rail of icons with small labels.
@@ -80,7 +95,7 @@ On a phone:
 - Do not put buttons with text side by side. Stack them at full width.
 - Touch targets are at least 44 px.
 
-## 7. Show information in the form that fits it
+## 8. Show information in the form that fits it
 
 Before you write a title or a big number, ask what kind of information it is, and which form lets people understand it fastest:
 
@@ -101,17 +116,20 @@ Before you write a title or a big number, ask what kind of information it is, an
 - A visual must make something quicker to see. If a word or a number is quicker, use that. Never add a chart to fill space.
 - Label a chart directly on its parts, so that it needs no legend.
 
-## 8. Behaviour and content
+## 9. Behaviour, motion and content
 
 - **Show, do not explain.** No legends, hints, subtitles or sentences about the interface. If a visual needs explaining, change the visual.
 - **Be brief.** A row in a list has a name, one supporting detail and one status. The rest is behind it.
-- **Everything reacts** at once: hover, press, focus, selected, loading, done, failed. After a change, show it where it happened.
-- **Motion explains** a change, for 150 to 250 ms. Nothing loops, bounces or delays the user. Respect `prefers-reduced-motion`.
+- **Everything reacts** at once: hover, press, focus, selected, loading, done, failed. Controls feel physical: they give a little when pressed, follow the finger when dragged, and settle into place.
+- **Let people handle things directly** where it suits the job: drag, swipe, scrub, pinch, flip through. Always keep a plain button or key that does the same.
+- **Make the signature interaction special.** Plan it like a small scene: what moves first, what follows, and how it ends. Things travel from where they were to where they go, and what depends on them changes too.
+- **Motion has a reason:** it shows a cause, a place or a result. Quick feedback takes 100 to 250 ms. The signature moment may take up to about 600 ms, and must never make the user wait. Use natural easing or a gentle spring. If motion adds nothing, leave it out. Respect `prefers-reduced-motion`.
+- **Finish well.** Give the good outcomes, such as an empty queue, a paid bill or a full rota, a moment that feels earned.
 - **Everything that looks clickable works.**
 - **Use difficult data:** names of 2 characters and of 60, a long word with no spaces, other alphabets, zero, one and far too many items, missing values, very large numbers, late and failed things. Decide what wraps, what shortens and what scrolls. Design the empty state.
 - Text contrast is at least 4.5 to 1. Everything works from the keyboard. Nothing scrolls sideways or overlaps.
 
-## 9. Look, and do it again
+## 10. Look, and do it again
 
 Your first version is a draft. Do at least three rounds:
 
@@ -119,7 +137,9 @@ Your first version is a draft. Do at least three rounds:
 2. Glance at it as a stranger. What did you see first? Was it the most important thing right now? What would you press?
 3. Ask of each device: is this what they need *there*?
 4. Judge it as a picture, apart from how it works. Put it beside the best product you know. What looks cheaper, and why?
-5. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
-6. Write down the three weakest things and fix them. For clutter, remove. For plainness, refine type, colour, surface and spacing. Do not add decoration.
+5. Play with it. Record the signature interaction and look at it frame by frame. Do you want to do it again? Is anything stiff, abrupt or dead to the touch?
+6. Cover the logo. Can you still tell whose job this is for?
+7. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
+8. Write down the three weakest things and fix them. For clutter, remove. For flatness, look again at the lead, the scale, the media, the motif and the motion. Delight never costs clarity: if an idea makes the page slower to understand, drop it.
 
-Click through it for real: open, change, save, cancel. Stop when you would be proud to show it.
+Click through it for real: open, change, save, cancel. Stop when you would be proud to show it, and people would want to play with it.

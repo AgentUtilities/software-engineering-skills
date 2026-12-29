@@ -1,8 +1,11 @@
 {
   "name": "great-design",
   "version": "0.1.0",
-  "description": "Interfaces that are calm, clear and alive: one job per page, few words, room to breathe, and tested on every screen size with messy data.",
-  "author": { "name": "AgentUtilities", "url": "https://github.com/AgentUtilities" },
+  "description": "Interfaces that are beautiful, clear and a delight to use, made for one job, and designed separately for desktop, tablet and phone.",
+  "author": {
+    "name": "AgentUtilities",
+    "url": "https://github.com/AgentUtilities"
+  },
   "repository": "https://github.com/AgentUtilities/software-engineering-skills",
   "license": "MIT"
 }

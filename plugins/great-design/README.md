@@ -1,12 +1,13 @@
 # great-design
 
-Interfaces that are beautiful, calm and clear: one job per page, few words, room to breathe, and a design of its own for each device.
+Interfaces that are beautiful, clear and a delight to use, made for one job, and designed separately for desktop, tablet and phone.
 
 ## What it does
 
 - **Starts in Claude Design.** Artboards for desktop, tablet and phone come first, then the real page to match.
 - **Puts what matters now first,** and works out what the person needs on each device.
 - **Shows information in the form that fits it,** such as a timeline, a chart or an icon, with no legends or explanations.
+- **Makes it a delight:** a look and a motif from the user's own world, real media, and one interaction worth playing with.
 - **Uses one palette and one icon pack.** It never draws its own icons.
 - **Tests with difficult data** on every screen size, looks at the result, and does it again.
 

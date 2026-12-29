@@ -14,7 +14,7 @@ For Claude Code, and other agents that read [Agent Skills](https://agentskills.i
 | --- | --- |
 | **[keep-me-up-to-date](plugins/keep-me-up-to-date)** | Your agent sends pictures and short updates while it works, and so do its subagents. You and your main agent see a wrong turn while it is still cheap to fix, so you can trust subagents with more. |
 | **[isolate-my-agents](plugins/isolate-my-agents)** | Subagents work on their own from a complete spec, without your whole conversation. They need less help, cost less, and can run on smaller models. |
-| **[great-design](plugins/great-design)** | Interfaces that are beautiful, calm and clear, with a design of its own for desktop, tablet and phone. |
+| **[great-design](plugins/great-design)** | Interfaces that are beautiful, clear and a delight to use, made for one job, and designed separately for desktop, tablet and phone. |
 
 `isolate-my-agents` and `keep-me-up-to-date` work well together: the first gives a cheaper agent clear direction, and the second lets your main agent correct it early.
 
