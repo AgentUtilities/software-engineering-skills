@@ -99,6 +99,8 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
 
+**Save your images for the storyboard and the page ideas.** Make each look book idea once. Do not remake one only to fix small text, because the real page will have real text.
+
 **Use a fallback only if there is no image generator, or it still does not work after you try again.** The fallback is an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
 
 **If you use the fallback, tell the user.** Say that the look book was made without an image generator, why, and that the result may not be as good.
@@ -107,6 +109,8 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 - **A collage of the feel:** the images, textures, materials, places and objects that capture the brand.
 - **The brand itself:** colour swatches, typography, the look and feel, the vibe, and a wordmark or logo. Include any other marks that you will continue to use to make it memorable.
+
+**The look book is about how the brand feels to people, not how the product works.** Fill it with life: people, places, light, colour and emotion. It is not a technical drawing or a specification sheet, so leave out captions, codes, measurements and figure numbers.
 
 **Carry the logo and marks through the whole design,** so that people remember them. If the user has already provided a logo, use it.
 
