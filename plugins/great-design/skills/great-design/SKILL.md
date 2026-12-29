@@ -17,15 +17,17 @@ Show the user these, in this order. You do not need to wait for approval.
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
 2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
 3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what changes, and how it ends.
-4. **Every screen:** what each one is for, and how people move between them.
+4. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
-Then build, and give every screen the same care as the first.
+Then build one screen, look at it, and make it incredible before you start the next. Give every screen the same care as the first.
 
 ## Build best in class
 
 **Obsessive levels of detail make great products.** Best in class means that the top 1% of people in the design area would build this. Use your creative freedom to build something that truly sits at the forefront of what could be done.
+
+**Detail means how well each thing is made, not how many things there are.** One thing done beautifully is better than ten small ones. Take things away until only what matters is left.
 
 **There is no place for generic or simple.** Every decision must have a reason, and tie back to what the brand is.
 
@@ -133,7 +135,13 @@ Keep each flow and page to viewing and acting on one subject, or one list of sub
 
 ## 3. Build
 
-Design the screens from the language and the flows, so that each step leads naturally to the next. Then build the real thing to match. The rest of this page is what to aim for while you do.
+**Use an image generator to create page ideas before you build them.** Take them as inspiration, never certainty. Keep what makes them beautiful: the composition, scale, imagery and mood.
+
+**A beautiful picture is not always a good experience.** Image generators do not know what people need to do. The flows decide the content, the words, the navigation and what is easy to use, so leave out anything in the picture that gets in the way.
+
+Images can cost the user money, so make one good idea for each important page, not every page.
+
+Design the screens from the language, the flows and the page ideas, so that each step leads naturally to the next. Then build the real thing to match. The rest of this page is what to aim for while you do.
 
 ## Make it beautiful
 
@@ -159,6 +167,8 @@ Design the screens from the language and the flows, so that each step leads natu
 - **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong. It is acceptable to find, create or generate material that can be used. Use real images in the product itself, not only in the guidelines. If one fails, try again.
 - **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
 - **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
+- **Do not fall back on your own habits.** Cream paper backgrounds, one italic serif word in a headline, and tiny typewriter-style labels are what AI makes when it stops thinking. If you used them last time, choose something else.
+- **Use words that a normal visitor would say.** Never invent codes, readings or technical labels to make a page look clever.
 
 ## Make it feel alive
 
@@ -249,6 +259,8 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well.
 
 **Take pictures of your work, and compare them with the best of the best** on Dribbble and similar websites. Iterate while you look at them, and make sure that every detail is captured beautifully.
+
+**Put the page next to the look book.** They must feel like the same brand. If the look book is beautiful and the page is boxes of small text, start the page again.
 
 Then ask:
 
