@@ -59,11 +59,16 @@ Show the brand definition and the language to the user with a picture, ask "Does
 
 If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
 
-Then decide which pages the flows need. No page should feel busy, and each one answers one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
+Then decide which pages the flows need. No page should feel busy, and most answer one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
 
-**Realistically, a page should have one thing to do.** A home page should drive people to do the thing that the product solves, and its header and call to action should be about that one problem. It is different if the product truly solves lots of things.
+**Realistically, a page should have one thing to do. Do not overload the user with decisions.** How much a page takes on depends on what you are building:
 
-Keep each flow and page to viewing and acting on one subject, or one list of subjects, at a time. A dashboard may go wider when its purpose is to show overall performance. Too many data points, or too many different data sets and components together, confuse people.
+- **A website, such as a home page or an online store,** often needs to solve only one problem. Drive people to do the thing that the product solves, and make the header and call to action about it. It is different if the product truly solves lots of things.
+- **A web app** commonly has a home page or dashboard that answers several questions. Users do not always need the problem or the answer written out, because graphs and tables can show it.
+
+Separate the concerns. Users will make up their own minds, and spacing and clear differences between the parts help them find what they want.
+
+Keep each flow and page to viewing and acting on one subject, or one list of subjects, at a time. Too many data points, or too many different data sets and components together, confuse people.
 
 ## 3. Build
 
