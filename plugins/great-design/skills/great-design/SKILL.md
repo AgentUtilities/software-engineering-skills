@@ -181,7 +181,7 @@ Showing what matters most right now does not mean driving the user's attention t
 
 Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, it is normal to reduce the content the user sees, to focus on what is important. Do not squeeze the desktop page into one long column.
 
-- On websites, the navigation should stay fixed to the top of the browser most of the time. It is very rare that it should not.
+- **If navigation is displayed at the top, always make sure that it follows the user throughout the site and is fixed correctly.** The same goes for navigation at the bottom, unless it is a footer.
 - In web apps, prefer vertical navigation on larger screens.
 - On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
 - Use the whole screen, unless that hurts the experience.
