@@ -14,7 +14,7 @@ Do design work in Claude Design, before you write the real code. Look for it in 
 
 1. Start with artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
 2. Give the user the link as soon as there is something on it.
-3. Improve the artboards until they pass section 8. They are HTML, so open their files in a headless browser to take pictures of them.
+3. Improve the artboards until they pass section 9. They are HTML, so open their files in a headless browser to take pictures of them.
 4. Then build the real thing to match. If the design changes while you build, update the artboards.
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
@@ -79,7 +79,28 @@ On a phone:
 - Do not put buttons with text side by side. Stack them at full width.
 - Touch targets are at least 44 px.
 
-## 7. Behaviour and content
+## 7. Show information in the form that fits it
+
+Before you write a title or a big number, ask what kind of information it is, and which form lets people understand it fastest:
+
+| Information | Often best as |
+| --- | --- |
+| Change over time | line or bar chart, sparkline |
+| Parts of a whole, progress, a limit | a bar that fills |
+| Comparing amounts | bars, or aligned figures in a table |
+| When things happen, or overlap | timeline or calendar |
+| Status or type | icon with a word, badge |
+| People | avatar with a name |
+| Place | map |
+| Steps | a stepper |
+| One exact value that matters most | a large number |
+
+- Do not use large type or another heading to make something feel important. Use the right form, position and space. One large element on a page is usually enough.
+- Leave out a title when the content already says what it is.
+- A visual must make something quicker to see. If a word or a number is quicker, use that. Never add a chart to fill space.
+- Label a chart directly on its parts, so that it needs no legend.
+
+## 8. Behaviour and content
 
 - **Show, do not explain.** No legends, hints, subtitles or sentences about the interface. If a visual needs explaining, change the visual.
 - **Be brief.** A row in a list has a name, one supporting detail and one status. The rest is behind it.
@@ -89,7 +110,7 @@ On a phone:
 - **Use difficult data:** names of 2 characters and of 60, a long word with no spaces, other alphabets, zero, one and far too many items, missing values, very large numbers, late and failed things. Decide what wraps, what shortens and what scrolls. Design the empty state.
 - Text contrast is at least 4.5 to 1. Everything works from the keyboard. Nothing scrolls sideways or overlaps.
 
-## 8. Look, and do it again
+## 9. Look, and do it again
 
 Your first version is a draft. Do at least three rounds:
 
@@ -97,6 +118,7 @@ Your first version is a draft. Do at least three rounds:
 2. Glance at it as a stranger. What did you see first? Was it the most important thing right now? What would you press?
 3. Ask of each device: is this what they need *there*?
 4. Judge it as a picture, apart from how it works. Put it beside the best product you know. What looks cheaper, and why?
-5. Write down the three weakest things and fix them. For clutter, remove. For plainness, refine type, colour, surface and spacing. Do not add decoration.
+5. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
+6. Write down the three weakest things and fix them. For clutter, remove. For plainness, refine type, colour, surface and spacing. Do not add decoration.
 
 Click through it for real: open, change, save, cancel. Stop when you would be proud to show it.
