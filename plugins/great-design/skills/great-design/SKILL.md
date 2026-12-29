@@ -10,6 +10,8 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 ## Before you write any code
 
+**Before you do anything, ask yourself: "How can I make this experience as remarkable, magical, usable and unique as possible?"**
+
 Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
