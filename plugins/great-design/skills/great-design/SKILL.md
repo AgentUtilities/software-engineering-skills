@@ -19,15 +19,13 @@ This is direction, not a recipe. It does not tell you what the design looks like
 
 ## Always use Claude Design
 
-Do all design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`. Design there first, share the link early, then build to match. If you cannot reach it, tell the user, and design in the browser.
+Do all design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`. Share the link early. If you cannot reach it, tell the user, and design in the browser.
 
-## Understand before you draw
+Work in this order: **design the language, create the flows, then build.**
 
-- **Who is it for?** Their job, their situation, the hardware they are likely to use, and what they need at that moment.
-- **What are the key journeys?** If the project has no user stories, write a few short ones: how people start, what they do, the good outcome, what could block them, and where they might leave. Design the flow, not separate screens.
-- **What is each page's one user story?** For example: "How is my business doing?" Everything on the page serves that story. Anything else belongs in another section, a tab or a sub-navigation.
+## 1. Design the language
 
-## Find the look
+Start with who this is for: their job, their situation, and the hardware they are likely to use.
 
 If there is already a brand or a design language, follow it, think about it, and fill in the gaps.
 
@@ -38,7 +36,17 @@ If not, create one that belongs to this product:
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 - **If nothing points anywhere,** a simple, clean, modern SaaS product is a good place to start, but it is not the finish.
 
-Show the identity to the user with a picture, ask "Does this look right?", and carry on while they look.
+Show the language to the user with a picture, ask "Does this look right?", and carry on while they look.
+
+## 2. Create the flows
+
+If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
+
+Then decide which pages the flows need. Each page serves one user story, for example: "How is my business doing?" Everything on the page serves that story. Anything else belongs in another section, a tab or a sub-navigation.
+
+## 3. Build
+
+Design the screens from the language and the flows, so that each step leads naturally to the next. Then build the real thing to match. The rest of this page is what to aim for while you do.
 
 ## Make it beautiful
 
