@@ -14,7 +14,7 @@ Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph.
 2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
-3. **Every screen:** what each one is for, how people move between them, and where the wow moments are.
+3. **Every screen:** what each one is for, and how people move between them. For websites, describe the wow experience from start to finish, and what makes it unbelievable.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
@@ -164,7 +164,15 @@ This is for homepages, product pages, and any other page that has to win people 
 
 **Think of a unique experience that makes people look at the website and go "wow".** It should usually tie to the product or service itself, and show how incredible it is. It is the sort of thing that people share with their friends.
 
-**Wow moments should come often,** not only on the first screen. It should almost feel like bliss to use the website.
+**The whole page is the wow experience.** It is not a normal page with a few clever things on it. It should be unique, and feel almost unbelievable.
+
+**Build it around one big idea: the product doing its job, in front of the visitor.** Start with how things are without it, and let them live the change as they move through the page. Do not describe it. Make it happen.
+
+**The wow should come often,** not only on the first screen. Every part of the page carries the experience forward, and it should almost feel like bliss to use.
+
+**It has to be genuinely wow, not "oh, ok".** Imagine someone seeing it for the first time. If they would nod and scroll on, push the idea further or replace it.
+
+**Build the experience first, and give it the most time.** Then go through it as a visitor would, and ask again: "wow", or "oh, ok"?
 
 **Be generous with animation here.** Let the product move, react and show what it can do as people scroll and explore. If the page is just as good as a still picture, it is not finished.
 
