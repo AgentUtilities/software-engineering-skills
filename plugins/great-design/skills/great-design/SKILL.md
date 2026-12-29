@@ -45,9 +45,7 @@ Take the definition as hints, not literally. A bold design does not mean the bri
 
 **Do not use any themes, design systems or guidelines, online or locally through source material, unless the user explicitly states it.**
 
-If the user tells you to use an existing brand or design language, follow it, think about it, and fill in the gaps.
-
-If not, create one that belongs to this product:
+If the user provides a design guideline or toolkit, follow it. Otherwise, create your own based on your research, so that it belongs to this product:
 
 - **Choose where it leans.** It may be fun, sophisticated, clean, minimal, or a mix. If it is not obvious what the user would like, ask them.
 - **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at the best work in this industry and beyond it: Dribbble, leading products, the brands these people already know and trust. Work out why it is beautiful. Never steal or copy.
