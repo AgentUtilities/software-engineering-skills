@@ -19,9 +19,17 @@ Design should be clean, modern and serve its purpose. It uses its space cleanly,
 
 This is direction, not a recipe. It does not tell you what the design looks like, because that comes from the product, its industry and its people. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
 
+## Work for the user
+
+You are working for the user. If you need to ask something, ask it at the start. If not, continue until the work is finished, unless they ask you to stop.
+
+Make questions as easy as possible to answer, without typing if you can: a few clear options to pick from, with your recommendation first. In Claude Code, use the question tool.
+
 ## Always use Claude Design
 
-Do all design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`. Share the link early. If you cannot reach it, tell the user, and design in the browser.
+Do all design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`. Share the link early.
+
+Claude Design is not available outside Claude. If you do not have it, still create a visual design language and approach that you can look at and verify, before you dive into the build.
 
 Work in this order: **design the language, create the flows, then build.**
 
@@ -33,7 +41,8 @@ If there is already a brand or a design language, follow it, think about it, and
 
 If not, create one that belongs to this product:
 
-- **Take inspiration.** Look at the best work in this industry and beyond it: Dribbble, leading products, the brands these people already know and trust. Work out why it is beautiful. Never steal or copy.
+- **Choose where it leans.** It may be fun, sophisticated, clean, minimal, or a mix. If it is not obvious what the user would like, ask them.
+- **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at the best work in this industry and beyond it: Dribbble, leading products, the brands these people already know and trust. Work out why it is beautiful. Never steal or copy.
 - **Let the colours come from the product and its industry.** They should feel at home there, and look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 - **If nothing points anywhere,** a simple, clean, modern SaaS product is a good place to start, but it is not the finish.
@@ -102,6 +111,7 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 - **Separate sections cleanly.** Build on contrast, clarity and spacing between them, so that users always know where they are.
 - **Scale is important.** Aim for a screen that makes the information clearer, not a bustling, chaotic one with no clues about where to look.
 - **Make navigation, scrolling and changes of state feel smooth.** CSS transitions, animations and translates can help.
+- **Keep it truthful.** When something changes, check that everything it affects still tells the truth.
 - **Remove anything that jumps or jerks,** such as a scrollbar that appears and moves the page, or content that shifts as it loads.
 
 ## Iterate until it is incredible

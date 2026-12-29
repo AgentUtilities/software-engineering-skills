@@ -25,4 +25,4 @@ claude plugin marketplace add AgentUtilities/software-engineering-skills
 claude plugin install great-design@software-engineering-skills
 ```
 
-It uses Claude Design when your session can reach it. If not, it tells you, and designs in the browser.
+It uses Claude Design when it can. Outside Claude, it still creates a design language that can be checked before the build.
