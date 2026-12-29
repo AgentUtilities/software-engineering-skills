@@ -113,6 +113,8 @@ Use sample data that is large, messy and never the perfect case: very short and 
 
 Expect gaps too: no photo, a blank reading, no email or phone number. The design should still look intended, be honest about what is missing, and help people carry on.
 
+**When there is nothing to show, direct the user to the action that would fill it,** unless being empty is good news. A page of security breaches should not say "Add a breach". It could say that none were found, and lead to the searches that have been run so far.
+
 ## Keep it tidy and smooth
 
 - **Look for poor practice:** overlaps, text that breaks badly across lines, and anything misaligned or cut off.
