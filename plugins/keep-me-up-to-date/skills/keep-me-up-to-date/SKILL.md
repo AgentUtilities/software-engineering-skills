@@ -42,6 +42,7 @@ Send pictures with your file-sending tool (`SendUserFile` in Claude Code; look f
 
 - Tell the user what each one is doing when you start it.
 - Pass on what comes back as it arrives. Do not save it up until they have all finished.
+- **Treat every update as a check.** If a subagent is going the wrong way, message it now with the correction. Do not let it finish the wrong thing.
 - Look at a subagent's picture before you pass it on, and say which part of the work it belongs to.
 - If your subagents have not been given these instructions, put this in their brief: "Save a picture at each visible step, and report its full path with one line on what changed."
 

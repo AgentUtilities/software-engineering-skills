@@ -12,7 +12,7 @@ For Claude Code, and other agents that read [Agent Skills](https://agentskills.i
 
 | Skill | What it does |
 | --- | --- |
-| **[keep-me-up-to-date](plugins/keep-me-up-to-date)** | Your agent sends pictures and short updates while it works, and so do its subagents. You see a wrong turn while it is still cheap to fix. |
+| **[keep-me-up-to-date](plugins/keep-me-up-to-date)** | Your agent sends pictures and short updates while it works, and so do its subagents. You and your main agent see a wrong turn while it is still cheap to fix, so you can trust subagents with more. |
 
 Each skill is separate. Install only the ones you want.
 
