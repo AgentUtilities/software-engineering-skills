@@ -21,6 +21,14 @@ test('every plugin is listed, and every skill meets the Agent Skills limits', ()
   }
 })
 
+test('isolate-my-agents is loaded for the main agent, and its worker starts clean', () => {
+  const plugin = `${root}plugins/isolate-my-agents/`
+  const { hookEventName, additionalContext } = JSON.parse(execFileSync('node', [`${plugin}hooks/load.mjs`], { encoding: 'utf8' })).hookSpecificOutput
+  assert.equal(hookEventName, 'SessionStart')
+  assert.ok(additionalContext.startsWith('# Isolate my agents'))
+  assert.match(readFileSync(`${plugin}agents/worker.md`, 'utf8'), /^omitClaudeMd: true$/m)
+})
+
 for (const event of ['SessionStart', 'SubagentStart']) {
   test(`keep-me-up-to-date is loaded at ${event}`, () => {
     const out = execFileSync('node', [`${root}plugins/keep-me-up-to-date/hooks/load.mjs`, event], { encoding: 'utf8' })

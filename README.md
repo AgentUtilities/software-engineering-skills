@@ -13,6 +13,9 @@ For Claude Code, and other agents that read [Agent Skills](https://agentskills.i
 | Skill | What it does |
 | --- | --- |
 | **[keep-me-up-to-date](plugins/keep-me-up-to-date)** | Your agent sends pictures and short updates while it works, and so do its subagents. You and your main agent see a wrong turn while it is still cheap to fix, so you can trust subagents with more. |
+| **[isolate-my-agents](plugins/isolate-my-agents)** | Subagents work on their own from a complete spec, without your whole conversation. They need less help, cost less, and can run on smaller models. |
+
+They work well together: one gives a cheaper agent clear direction, and the other lets your main agent correct it early.
 
 Each skill is separate. Install only the ones you want.
 
@@ -23,6 +26,7 @@ Each skill is separate. Install only the ones you want.
 ```sh
 claude plugin marketplace add AgentUtilities/software-engineering-skills
 claude plugin install keep-me-up-to-date@software-engineering-skills
+claude plugin install isolate-my-agents@software-engineering-skills
 ```
 
 Then start a new session.
@@ -32,13 +36,15 @@ Then start a new session.
 Paste this into your agent:
 
 ```text
-Install the keep-me-up-to-date skill for me from
+Install the skills for me from
 https://github.com/AgentUtilities/software-engineering-skills
 
-1. Copy the folder plugins/keep-me-up-to-date/skills/keep-me-up-to-date to the place
-   where you load skills from, for all my projects.
-2. Add this line to your own global instructions file:
+1. Copy these two folders to the place where you load skills from, for all my projects:
+   plugins/keep-me-up-to-date/skills/keep-me-up-to-date
+   plugins/isolate-my-agents/skills/isolate-my-agents
+2. Add these lines to your own global instructions file:
    "Follow the keep-me-up-to-date skill on every task, and give it to any subagents."
+   "Follow the isolate-my-agents skill every time you start a subagent."
 3. Tell me which files you changed.
 ```
 

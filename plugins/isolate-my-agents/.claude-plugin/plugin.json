@@ -1,0 +1,8 @@
+{
+  "name": "isolate-my-agents",
+  "version": "0.1.0",
+  "description": "Subagents work on their own from a complete spec, so they need less help, cost less and can run on smaller models.",
+  "author": { "name": "AgentUtilities", "url": "https://github.com/AgentUtilities" },
+  "repository": "https://github.com/AgentUtilities/software-engineering-skills",
+  "license": "MIT"
+}

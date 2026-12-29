@@ -1,12 +1,20 @@
 {
   "name": "software-engineering-skills",
   "description": "Skills to make your agents deliver better software.",
-  "owner": { "name": "AgentUtilities", "url": "https://github.com/AgentUtilities" },
+  "owner": {
+    "name": "AgentUtilities",
+    "url": "https://github.com/AgentUtilities"
+  },
   "plugins": [
     {
       "name": "keep-me-up-to-date",
       "source": "./plugins/keep-me-up-to-date",
       "description": "Your agent sends pictures and short updates while it works, and so do its subagents."
+    },
+    {
+      "name": "isolate-my-agents",
+      "source": "./plugins/isolate-my-agents",
+      "description": "Subagents work on their own from a complete spec, so they need less help, cost less and can run on smaller models."
     }
   ]
 }

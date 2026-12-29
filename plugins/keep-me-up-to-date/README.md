@@ -30,6 +30,8 @@ It is on for every task. A small hook gives [the skill](skills/keep-me-up-to-dat
 
 A subagent cannot talk to you directly. It passes its pictures to the main agent, which passes them on.
 
+Use it with [isolate-my-agents](../isolate-my-agents) to run cheaper subagents, and still catch their mistakes early.
+
 ## Turn it off
 
 Say "stop the updates" to stop for one session. To stop for good:
