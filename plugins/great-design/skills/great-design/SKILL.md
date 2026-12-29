@@ -106,7 +106,7 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 - **A collage of the feel:** the images, textures, materials, places and objects that capture the brand.
 - **The brand itself:** colour swatches, typography, the look and feel, the vibe, and a wordmark or logo. Include any other marks that you will continue to use to make it memorable.
 
-**Carry the logo and marks through the whole design,** so that people remember them. If the business already has a logo, keep it.
+**Carry the logo and marks through the whole design,** so that people remember them. If the user has already provided a logo, use it.
 
 **It must include an image of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
