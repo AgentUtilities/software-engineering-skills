@@ -45,7 +45,7 @@ You are working for the user. If you need to ask something, ask it at the start.
 
 If the answer is obvious, do not ask. When you do ask, always give the user some options, and make them really different from each other. Make it as easy as possible to answer without typing, and put your recommendation first. In Claude Code, use the question tool.
 
-**Be honest about your limitations.** If something stops you from doing your best work, such as no image generator, fonts that you cannot load, or a browser that will not open, tell the user, rather than continuing.
+**Be honest about your limitations.** If something stops you from doing your best work, such as fonts that you cannot load, or a browser that will not open, tell the user, rather than continuing.
 
 ## Always use Claude Design
 
@@ -74,7 +74,7 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 - **Let the colours come from the product and its industry.** They should feel at home there, and look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 
-**Commit to one bold direction before you make the brand look, and give it a name.** Write down the look that anyone would expect for this product, then choose something else that still fits the brand. Decide the one thing that people will remember, and show it on every screen.
+**Commit to one bold direction before you make the look book, and give it a name.** Write down the look that anyone would expect for this product, then choose something else that still fits the brand. Decide the one thing that people will remember, and show it on every screen.
 
 **The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
@@ -88,7 +88,7 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **If you use the fallback, tell the user.** Say that the look book was made without an image generator, why, and that the result may not be as good.
 
-**Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
+**Design the look book as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
 
 **It must include an image of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
