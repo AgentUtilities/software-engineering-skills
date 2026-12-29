@@ -15,6 +15,11 @@
       "name": "isolate-my-agents",
       "source": "./plugins/isolate-my-agents",
       "description": "Subagents work on their own from a complete spec, so they need less help, cost less and can run on smaller models."
+    },
+    {
+      "name": "great-design",
+      "source": "./plugins/great-design",
+      "description": "Interfaces that are calm, clear and alive: one job per page, few words, room to breathe, and tested on every screen size with messy data."
     }
   ]
 }
