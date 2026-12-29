@@ -84,8 +84,9 @@ Claude Design artboards are still pictures, so make sure that the motion is in t
 Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, show what matters most right now, not the desktop page in one long column.
 
 - In web apps, prefer vertical navigation on larger screens.
-- On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side.
+- On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
 - Use the whole screen, unless that hurts the experience.
+- Use fixed height pages, and always scroll the content, not the page. Do the same inside contextual components, such as dialogs, sheets and side panels. Leave this out where it would go against the other advice here.
 
 ## Design for real life
 
