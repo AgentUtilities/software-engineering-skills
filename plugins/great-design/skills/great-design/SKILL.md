@@ -136,7 +136,7 @@ Claude Design artboards are still pictures, so make sure that the motion is in t
 
 Showing what matters most right now does not mean driving the user's attention to one specific point. Every user is different. Give them the tools to see what is important to them, and raise the information that is genuinely important. That is what delights them.
 
-- **Show, do not explain.** Avoid legends and short explanatory text unless they are really needed. Let the visuals describe what is happening.
+- **Show, do not explain.** Avoid legends, short explanatory text and status pills unless they are genuinely useful. Let the visuals describe what is happening.
 - **Keep it uncluttered,** with few buttons and few things to look at or do at once.
 - **Use patterns people already know.** Be original in the quality, not in how things work.
 - **Use modals sparingly,** for confirmations and light information, but never as a way of navigation. Too much context on a modal can be incredibly bad for the user, so never use one to show more than simple information.
