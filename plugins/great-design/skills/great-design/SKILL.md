@@ -14,7 +14,7 @@ Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph.
 2. **The brand look.** A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
-3. **Every screen:** what each one is for, and how people move between them.
+3. **Every screen:** what each one is for, how people move between them, and where the wow moments are.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
@@ -79,6 +79,8 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 **The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
 **The look book defines the entire visual direction, so it must be stunning.** Any failure here will result in a poor output. Open it and look at it as the user would. If it does not look stunning, do it again before you go any further.
+
+**The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel.
 
 **Use an image generator, if you can, to create a few ideas for the look book.** Make them really different from each other, show them to the user with your recommendation, and build on the strongest. If you do not have an image generator, warn the user that the results are better when you have access to one.
 
@@ -145,6 +147,18 @@ There is such a thing as overuse, but animations that respond to the user's inpu
 **Loading states are equally important,** and should be subtle and beautiful.
 
 Claude Design artboards are still pictures, so make sure that the motion is in the real build. Respect people who ask their device for less motion.
+
+## Make websites wow
+
+This is for homepages, product pages, and any other page that has to win people over.
+
+**The page should wow people, and make them want to do the thing it is built to do,** such as buy the product or get interested in it.
+
+**Think of a unique experience that makes people look at the website and go "wow".** It should usually tie to the product or service itself, and show how incredible it is. It is the sort of thing that people share with their friends.
+
+**Wow moments should come often,** not only on the first screen. It should almost feel like bliss to use the website.
+
+**Be generous with animation here.** Let the product move, react and show what it can do as people scroll and explore. If the page is just as good as a still picture, it is not finished.
 
 ## Make it clear
 
