@@ -55,13 +55,15 @@ Claude Design is not available outside Claude. If you do not have it, still crea
 
 Start with who this is for: their job, their situation, and the hardware they are likely to use.
 
-It often helps to work out what the business is, what its priorities are, and how it presents itself as a brand. Look for that first, and ask only if you cannot tell.
+It often helps to work out what the business is, what its priorities are, and what kind of brand it is. Look for that first, and ask only if you cannot tell.
 
 **Write a brand definition, one paragraph long.** Say who the business is, what matters to it, and how it should look and feel. It influences everything that comes after it: the language, the flows and the build.
 
 Take the definition as hints, not literally. A bold design does not mean the brightest colour in the world, unless that makes sense.
 
 **Do not use any themes, design systems or guidelines, online or locally through source material, unless the user explicitly states it.**
+
+**If the user asks for a design and has not specified a design system, do not take inspiration from their current public site or files.** A redesign is a user requesting a new take on their product, so do not look at their current designs.
 
 If the user provides a design guideline or toolkit, follow it. Otherwise, create your own based on your research, so that it belongs to this product:
 
