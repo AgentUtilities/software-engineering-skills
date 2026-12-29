@@ -78,11 +78,15 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
+**The look book defines the entire visual direction, so it must be stunning.** Any failure here will result in a poor output. Open it and look at it as the user would. If it does not look stunning, do it again before you go any further.
+
 **Use an image generator, if you can, to create a few ideas for the look book.** Make them really different from each other, show them to the user with your recommendation, and build on the strongest. If you do not have an image generator, warn the user that the results are better when you have access to one.
+
+**If the image generator fails or is overloaded, try again.** If it still does not work, tell the user, and make the look book as an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
 
 **Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
 
-**It must include an image that you generate of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
+**It must include an image of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
 Show it to the user with the brand definition, ask "Does this look right?", and carry on while they look.
 
