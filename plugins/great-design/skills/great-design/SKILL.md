@@ -72,9 +72,9 @@ Before you design, look at how the best current work handles this kind of screen
 
 Fitting the job means the right information, in the right order, with the right controls. It does not mean copying objects from that job.
 
-- **No metaphors.** Do not make the interface look or work like a physical object: no key cabinets, notebooks, pinboards, tickets, coffee cups or dashboards with dials. That borrows the limits of something built for another purpose, and people must decode it before they can use it.
+- **No metaphors.** Do not make the interface look or work like a physical object. That borrows the limits of something built for another purpose, and people must decode it before they can use it.
 - **No novelty in how it works.** Use patterns people already know: lists, tables, calendars, boards, cards, tabs, menus, dialogs. Be original in the quality, not in the concept.
-- **Plain words.** Name things as the user would to a colleague: "Book Priya", not "Give key to Priya".
+- **Plain words.** Name things as the user would to a colleague.
 
 ### Then get the craft right
 
@@ -83,10 +83,8 @@ Aim for high fidelity: crisp, precise and rich at 4K, good enough to post on Dri
 - **Type:** a well-made typeface, loaded properly, not the system default. Few sizes, with a clear jump between them. Figures that line up in columns.
 - **Surfaces:** a soft background with cleaner surfaces on it, fine borders, and gentle shadows only on things that float. One corner radius family.
 - **Space:** the first thing people should feel. Generous margins, room around what matters, one spacing scale, and edges that line up across the whole page. Fewer things, larger, beats more things, smaller.
-- **Guide the eye gently.** No harsh design or harsh contrast. Use position, size, space and soft colour to lead people to what matters, before you use a dark fill, a heavy line or a loud colour. The eye should land in the right place without being pushed.
-- **Selected and active items** get a soft tint from the palette, and slightly stronger text or icon. Never a black or near-black block, and never a dark outline.
-- **Lines whisper.** Use space first, then a small change of background, then a line. A line is only just darker than the surface it is on. Do not put dark outlines around buttons, cards, inputs or dialogs.
-- **Sharpness:** this comes from precision, not from heavy contrast. Text is a deep, softened tone of the palette, not pure black, and still easy to read. Shadows are faint and only on things that float. Everything on whole pixels. Vector icons, photos at twice their display size or more, and icons centred by eye with their text.
+- **Guide the eye gently.** Nothing harsh. Use colour, design and layout together to direct attention, so that the eye lands in the right place without being pushed. Every element should be only as strong as it is important.
+- **Sharpness** comes from precision and care, not from heavy contrast.
 - **Detail:** avatars, status marks, charts, empty states and selected rows get as much care as the headline.
 - **Depth and variety:** give the page a clear lead, and change the scale and the kind of thing people look at: a photo, a chart, a face, a short line of text. An even grid of similar rows and cards is what makes a page feel flat.
 
@@ -94,10 +92,10 @@ Avoid what looks generated: purple or blue gradients, gradient text, glows, fros
 
 ## 5. Colour
 
-- Choose one palette in which every colour belongs. Take the accent, focus, selected and link colours from the brand, or from the same family. A warm brown page with bright blue highlights is wrong.
+- Choose one palette in which every colour belongs. Take the accent, focus, selected and link colours from the brand, or from the same family.
 - Tune the alert colours to the palette too: same warmth, same strength. They must still read as success, warning and danger.
-- Choose the palette for this product and its people. Do not settle for the first one that comes to mind: dark green or teal on off-white, with rounded white cards, is becoming as common as purple gradients.
-- Mostly neutral and soft. A strong, filled colour is for the one main action, and small touches of it for what matters most right now. If two things compete, make one quieter.
+- Choose the palette for this product and its people. Do not settle for the first one that comes to mind.
+- Use colour sparingly, to draw attention to what matters most right now. If two things compete, make one quieter.
 - Never use colour alone. Add an icon, a shape or a word.
 
 ## 6. Images and other media
@@ -178,7 +176,7 @@ Your first version is a draft. Do at least three rounds:
 2. Glance at it for five seconds as a stranger who has never seen it. What question does this page answer? What matters most? What would you press? If any answer is slow, or needs you to work out an idea, simplify the idea.
 3. Ask of each device: is this what they need *there*?
 4. Judge it as a picture, apart from how it works. Put it beside the best product you know. What looks cheaper, and why?
-5. Squint at it, or blur the picture. Only the most important thing should stand out. If a selected item, a line, an outline or a dark block jumps out first, soften it.
+5. Squint at it, or blur the picture. Does the most important thing stand out first? If something less important does, soften it.
 6. Zoom in to 200%. Look at spacing, alignment, edges, icons and text. Fix everything that is slightly off.
 7. Play with it. Record the most used action and look at it frame by frame. Is anything stiff, abrupt or dead to the touch?
 8. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
