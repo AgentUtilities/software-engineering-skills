@@ -43,7 +43,9 @@ It often helps to work out what the business is, what its priorities are, and ho
 
 Take the definition as hints, not literally. A bold design does not mean the brightest colour in the world, unless that makes sense.
 
-If there is already a brand or a design language, follow it, think about it, and fill in the gaps.
+**Do not use any themes, design systems or guidelines, online or locally through source material, unless the user explicitly states it.**
+
+If the user tells you to use an existing brand or design language, follow it, think about it, and fill in the gaps.
 
 If not, create one that belongs to this product:
 
