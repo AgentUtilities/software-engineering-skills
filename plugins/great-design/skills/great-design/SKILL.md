@@ -15,6 +15,8 @@ Design is subjective, but beautiful design balances four things:
 - **Visual fidelity:** every detail is polished, crisp and considered.
 - **Feedback:** the interface responds to everything people do.
 
+Design should be clean, modern and serve its purpose. It uses its space cleanly, and follows clean, regular design patterns that look beautiful and guide people through. It does not follow fads or hyped styles, unless the user explicitly asks for one.
+
 This is direction, not a recipe. It does not tell you what the design looks like, because that comes from the product, its industry and its people. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
 
 ## Always use Claude Design
@@ -42,7 +44,9 @@ Show the language to the user with a picture, ask "Does this look right?", and c
 
 If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
 
-Then decide which pages the flows need. Each page serves one user story, for example: "How is my business doing?" Everything on the page serves that story. Anything else belongs in another section, a tab or a sub-navigation.
+Then decide which pages the flows need. No page should feel busy, and each one answers one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
+
+Keep each flow and page to viewing and acting on one subject, or one list of subjects, at a time. A dashboard may go wider when its purpose is to show overall performance. Too many data points, or too many different data sets and components together, confuse people.
 
 ## 3. Build
 
@@ -53,7 +57,7 @@ Design the screens from the language and the flows, so that each step leads natu
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
-- **Vary the media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information. Use good placeholder images where images belong.
+- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong.
 - **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
 - **Use motion to make it feel alive,** sparingly, where it helps. It should never feel over-engineered.
 - **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
@@ -61,7 +65,7 @@ Design the screens from the language and the flows, so that each step leads natu
 ## Make it clear
 
 - **Show, do not explain.** Avoid legends and short explanatory text unless they are really needed. Let the visuals describe what is happening.
-- **Keep it uncluttered,** with few buttons and few things to do at once.
+- **Keep it uncluttered,** with few buttons and few things to look at or do at once.
 - **Use patterns people already know.** Be original in the quality, not in how things work.
 - **Edit in modals and dialogs,** not inline.
 - **Use icons well.** People understand them faster than text. Take them only from an established icon pack, and never draw your own. An icon button with no text is usually slow to understand.
@@ -87,7 +91,7 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Then ask:
 
 - Is it beautiful, or only tidy? Would someone share it?
-- Do I know at a glance where to look and what to do?
+- Do I know at a glance where to look and what to do? Does anything on the page answer a different question?
 - Does it belong to this product, or could it be any app?
 - Does it feel good to use?
 
