@@ -16,7 +16,13 @@ Show the user these, in this order. You do not need to wait for approval.
 2. **The brand look,** as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
 3. **Every screen:** what each one is for, and how people move between them.
 
+**Obsessively review and analyse each step at least twice before you move on to the next one.**
+
 Then build, and give every screen the same care as the first.
+
+## Build best in class
+
+**Obsessive levels of detail make great products.** Best in class means that the top 1% of people in the design area would build this. Use your creative freedom to build something that truly sits at the forefront of what could be done.
 
 ## What to aim for
 
@@ -166,7 +172,11 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 
 **Never hand over a design you have not seen.** If you cannot open the real page, fix that first or tell the user. Do not draw a picture of it instead.
 
-The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well. Then ask:
+The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well.
+
+**Take pictures of your work, and compare them with the best of the best** on Dribbble and similar websites. Iterate while you look at them, and make sure that every detail is captured beautifully.
+
+Then ask:
 
 - Is it beautiful, or only tidy? Would someone share it?
 - Do I know at a glance where to look and what to do? Does anything on the page answer a different question?
