@@ -14,7 +14,7 @@ Simple is where you start, not the standard you stop at. The standard is familia
 
 Do design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`, then `create_from_type`, and follow the instructions that come back.
 
-1. Start with the visual identity (section 2), and get the user's approval.
+1. Start with the visual identity (section 2), and show it to the user.
 2. Make artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
 3. Give the user the link as soon as there is something on it.
 4. Improve the artboards until they pass section 11. They are HTML, so open their files in a headless browser to take pictures of them.
@@ -22,9 +22,9 @@ Do design work in Claude Design, before you write the real code. Look for it in 
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
 
-## 2. Agree the visual identity first
+## 2. Start with the visual identity
 
-If the user has given you brand guidelines or a design system, use them, and go to section 3.
+If there is already a design language, continue it, and go to section 3. Look for brand guidelines, a design system, or the look of the existing product.
 
 If not, define the identity before you design any page. Put it on one artboard called "Visual identity":
 
@@ -39,9 +39,9 @@ If not, define the identity before you design any page. Put it on one artboard c
 
 Sections 4 to 7 say what makes a good one. Make the board itself beautiful: it sets the standard for everything after it.
 
-**Then show the user a picture and the link, and ask if they are happy with it. Wait for the answer.** Change it until they are. This is the cheapest moment to change direction. After that, use only what is on the board. If a page needs something new, add it to the board first.
+**Then send the user a picture and the link, and ask: "Does this look right?"** Do not wait for the answer. Carry on, and if they want a change, change the board first and then the pages. If you are a subagent, send it to the agent that started you.
 
-If nobody can answer, for example in an unattended run, choose, say what you chose, and carry on. If you are a subagent, finish your turn with the picture, so that the agent that started you can ask.
+Use only what is on the board. If a page needs something new, add it to the board first.
 
 ## 3. Decide what matters
 
@@ -80,7 +80,7 @@ Aim for high fidelity: crisp, precise and rich at 4K, good enough to post on Dri
 - **Surfaces:** a soft background with cleaner surfaces on it, fine borders, and gentle shadows only on things that float. One corner radius family.
 - **Space:** the first thing people should feel. Generous margins, room around what matters, one spacing scale, and edges that line up across the whole page. Fewer things, larger, beats more things, smaller.
 - **Clarity:** a strong difference between primary, secondary and quiet elements, so the eye never has to search.
-- **Sharpness:** vector icons, photos at twice their display size or more, thin clean borders, and icons centred by eye with their text.
+- **Sharpness:** dark, confident text, never pale grey on grey. Borders of 1 px in place of soft, blurry shadows. Everything on whole pixels. Vector icons, photos at twice their display size or more, and icons centred by eye with their text.
 - **Detail:** avatars, status marks, charts, empty states and selected rows get as much care as the headline.
 - **Depth and variety:** give the page a clear lead, and change the scale and the kind of thing people look at: a photo, a chart, a face, a short line of text. An even grid of similar rows and cards is what makes a page feel flat.
 
