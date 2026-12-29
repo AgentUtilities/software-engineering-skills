@@ -84,6 +84,10 @@ Design the screens from the language and the flows, so that each step leads natu
 
 **Some designs may make you want to think outside the box.** If the user has not given you a clear outline of what the page does, have a bit of fun and try something different. That does not mean chaos. Explore what the page's questions really mean, and how you could answer them in novel, interesting ways that make the user say "That's awesome, that helps me." Equally, the design may not need it.
 
+**Sometimes, it might feel right to create something completely unique, abstract and incredible.** This may be apparent in the user's prompt, but it can also come from the general feel. Something that demands attention, like a presentation, something playful, or something beautiful and sophisticated should command a truly unique experience.
+
+**Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, but it must be related to the product and analysed heavily. No abstract art is acceptable until you have looked at it and checked it for failures.
+
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
@@ -93,9 +97,11 @@ Design the screens from the language and the flows, so that each step leads natu
 
 ## Make it feel alive
 
-Use motion design and animation to make the page feel reactive. Button presses, hovers and transitions make the page feel alive. A reactive page delights the user and feels responsive, which helps with overall satisfaction.
+**Animations make the application feel alive.** They are important, and should be used when changing pages, showing modals, or reacting to the user, such as button presses and hovers. A reactive page delights the user and feels responsive, which helps with overall satisfaction.
 
 There is such a thing as overuse, but animations that respond to the user's input, or signify new data, usually make sense.
+
+**Loading states are equally important,** and should be subtle and beautiful.
 
 Claude Design artboards are still pictures, so make sure that the motion is in the real build. Respect people who ask their device for less motion.
 
