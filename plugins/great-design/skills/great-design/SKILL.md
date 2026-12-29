@@ -78,6 +78,8 @@ Design the screens from the language and the flows, so that each step leads natu
 
 ## Make it beautiful
 
+**A beautiful thing is made up of a lot of great things working together.** Each component of something beautiful feels great.
+
 **Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Keep it familiar to use, and go further with the composition, type, imagery and detail, until it could only belong to this product.
 
 **Designs should feel unique.** You do not have to change the landscape, but each design should feel beautiful, and different every time. Let what makes it unique run through the whole design, not just one picture at the top.
@@ -91,7 +93,7 @@ Design the screens from the language and the flows, so that each step leads natu
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
-- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong.
+- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong. It is acceptable to find, create or generate material that can be used.
 - **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
 - **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
 
