@@ -1,0 +1,8 @@
+{
+  "name": "keep-me-up-to-date",
+  "version": "0.1.0",
+  "description": "Your agent sends pictures and short updates while it works, and so do its subagents.",
+  "author": { "name": "AgentUtilities", "url": "https://github.com/AgentUtilities" },
+  "repository": "https://github.com/AgentUtilities/software-engineering-skills",
+  "license": "MIT"
+}
