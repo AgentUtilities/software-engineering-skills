@@ -69,6 +69,8 @@ Design the screens from the language and the flows, so that each step leads natu
 
 ## Make it beautiful
 
+**Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Keep it familiar to use, and go further with the composition, type, imagery and detail, until it could only belong to this product.
+
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
@@ -121,6 +123,8 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 - **Remove anything that jumps or jerks,** such as a scrollbar that appears and moves the page, or content that shifts as it loads.
 
 ## Iterate until it is incredible
+
+**Never hand over a design you have not seen.** If you cannot open the real page, fix that first or tell the user. Do not draw a picture of it instead.
 
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well. Then ask:
 
