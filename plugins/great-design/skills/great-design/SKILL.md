@@ -100,6 +100,8 @@ Show it to the user with the brand definition, ask "Does this look right?", and 
 
 If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
 
+**Think about the task at hand: what conventionally makes it difficult to do, and what can make it easier.** You can introduce that in the copy, and even think about how the design can make it feel effortless.
+
 Then decide which pages the flows need. No page should feel busy, and most answer one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
 
 **Realistically, a page should have one thing to do. Do not overload the user with decisions.** How much a page takes on depends on what you are building:
