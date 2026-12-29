@@ -14,14 +14,36 @@ Simple is where you start, not the standard you stop at. The standard is familia
 
 Do design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`, then `create_from_type`, and follow the instructions that come back.
 
-1. Start with artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
-2. Give the user the link as soon as there is something on it.
-3. Improve the artboards until they pass section 10. They are HTML, so open their files in a headless browser to take pictures of them.
-4. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
+1. Start with the visual identity (section 2), and get the user's approval.
+2. Make artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
+3. Give the user the link as soon as there is something on it.
+4. Improve the artboards until they pass section 11. They are HTML, so open their files in a headless browser to take pictures of them.
+5. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
 
-## 2. Decide what matters
+## 2. Agree the visual identity first
+
+If the user has given you brand guidelines or a design system, use them, and go to section 3.
+
+If not, define the identity before you design any page. Put it on one artboard called "Visual identity":
+
+- **Name and wordmark,** if the product has none yet
+- **Palette:** every colour, its value, and its job: background, surface, text, accent, success, warning, danger
+- **Type:** the typeface, the scale, and where each size is used
+- **Shape and space:** spacing scale, corner radius, borders, shadows
+- **Icons and images:** the icon pack, and the style of photo
+- **Layout:** how navigation, header, content and dialogs sit on desktop, tablet and phone
+- **Core components in their states:** buttons, list row, status, input, navigation item, dialog
+- **One small, real piece of the interface,** so that people can see it all working together
+
+Sections 4 to 7 say what makes a good one. Make the board itself beautiful: it sets the standard for everything after it.
+
+**Then show the user a picture and the link, and ask if they are happy with it. Wait for the answer.** Change it until they are. This is the cheapest moment to change direction. After that, use only what is on the board. If a page needs something new, add it to the board first.
+
+If nobody can answer, for example in an unattended run, choose, say what you chose, and carry on. If you are a subagent, finish your turn with the picture, so that the agent that started you can ask.
+
+## 3. Decide what matters
 
 Write down the answers before you draw:
 
@@ -35,7 +57,7 @@ Write down the answers before you draw:
 - **What do they do most here?** Make that the smoothest and most satisfying thing on the page.
 - **What can go?** Move it to another page, a tab or a dialog, or drop it.
 
-## 3. Make it beautiful
+## 4. Make it beautiful
 
 If the user gives a brand or a design language, follow it and fill its gaps in the same spirit. If not, choose one of these and commit to it:
 
@@ -64,7 +86,7 @@ Aim for high fidelity: crisp, precise and rich at 4K, good enough to post on Dri
 
 Avoid what looks generated: purple or blue gradients, gradient text, glows, frosted glass, emoji, rows of identical cards with a big number in each.
 
-## 4. Colour
+## 5. Colour
 
 - Choose one palette in which every colour belongs. Take the accent, focus, selected and link colours from the brand, or from the same family. A warm brown page with bright blue highlights is wrong.
 - Tune the alert colours to the palette too: same warmth, same strength. They must still read as success, warning and danger.
@@ -72,7 +94,7 @@ Avoid what looks generated: purple or blue gradients, gradient text, glows, fros
 - Mostly neutral. Strong colour is for what matters most right now. If two things compete, make one quieter.
 - Never use colour alone. Add an icon, a shape or a word.
 
-## 5. Images and other media
+## 6. Images and other media
 
 Heavy text is hard work. Where a picture is what people would really look at, show the picture.
 
@@ -82,20 +104,20 @@ Heavy text is hard work. Where a picture is what people would really look at, sh
 - Design for a missing, dark or badly cropped photo too.
 - Do not add stock photos as decoration.
 
-## 6. Icons
+## 7. Icons
 
 - **Use only icons from an established pack**, such as Lucide, Phosphor, Tabler or Material Symbols, and one pack per product. Install it, or copy the exact SVG from it.
 - **Never draw your own** icons, pictograms or illustrations. If the pack has no good match, use a word.
 - Use them freely where a picture is quicker than a word: navigation, status, types of thing, actions.
 - Give an icon a short label, unless everybody knows it, such as search, close or more.
 
-## 7. Layout and navigation
+## 8. Layout and navigation
 
 - **Web apps on desktop:** navigation goes down the left side, not across the top. Icon and label for each item.
 - **Tablet:** the same sidebar, or a narrow rail of icons with small labels.
 - **Phone:** navigation is a bar at the bottom, near the thumb, with three to five items. The main action is at the bottom too. Nobody should have to reach for the top, except for Back.
 - **Use the whole screen.** Do not centre an app in a narrow column with empty sides. Give the space to information that helps. Limit the width only for reading and for forms.
-- **One page, one user story.** Test every part of the page against the question from section 2. If it does not help to answer it, move it. Use tabs or a sub-navigation for areas with several parts, such as settings.
+- **One page, one user story.** Test every part of the page against the question from section 3. If it does not help to answer it, move it. Use tabs or a sub-navigation for areas with several parts, such as settings.
 - **One main button** on a page: the action that matters most right now. A second one, such as creating something new, is allowed if it is clearly quieter. An open dialog has its own main button. Do not repeat the same button on every row: open the row, or show its action when it is selected.
 - **Show lists as vertical lists,** one item per row, so the eye runs straight down. Use another form only when the information calls for it: a timeline or calendar for things in time, a map for places, a grid when people choose by picture.
 - **Few panels.** If a page needs more than about three, or a side column stacks several, move the least urgent to its own page.
@@ -108,7 +130,7 @@ On a phone:
 - Do not put buttons with text side by side. Stack them at full width.
 - Touch targets are at least 44 px.
 
-## 8. Show information in the form that fits it
+## 9. Show information in the form that fits it
 
 Before you write a title or a big number, ask what kind of information it is, and which form lets people understand it fastest:
 
@@ -129,7 +151,7 @@ Before you write a title or a big number, ask what kind of information it is, an
 - A visual must make something quicker to see. If a word or a number is quicker, use that. Never add a chart to fill space.
 - Label a chart directly on its parts, so that it needs no legend.
 
-## 9. Behaviour, motion and content
+## 10. Behaviour, motion and content
 
 - **Show, do not explain.** No legends, hints, subtitles or sentences about the interface. If a visual needs explaining, change the visual.
 - **Be brief.** A row in a list has a name, one supporting detail and one status. The rest is behind it.
@@ -142,7 +164,7 @@ Before you write a title or a big number, ask what kind of information it is, an
 - **Use difficult data:** names of 2 characters and of 60, a long word with no spaces, other alphabets, zero, one and far too many items, missing values, very large numbers, late and failed things. Decide what wraps, what shortens and what scrolls. Design the empty state.
 - Text contrast is at least 4.5 to 1. Everything works from the keyboard. Nothing scrolls sideways or overlaps.
 
-## 10. Look, and do it again
+## 11. Look, and do it again
 
 Your first version is a draft. Do at least three rounds:
 

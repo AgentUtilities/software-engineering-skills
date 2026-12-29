@@ -4,7 +4,8 @@ Interfaces that are beautiful, clear and a delight to use, made for one job, and
 
 ## What it does
 
-- **Starts in Claude Design.** Artboards for desktop, tablet and phone come first, then the real page to match.
+- **Agrees the look with you first.** If you have no brand guidelines, it designs a visual identity, and waits for you to approve it.
+- **Works in Claude Design.** Artboards for desktop, tablet and phone come first, then the real page to match.
 - **Puts what matters now first,** and works out what the person needs on each device.
 - **Shows information in the form that fits it,** such as a timeline, a chart or an icon, with no legends or explanations.
 - **Makes it a delight** through craft, not concepts: familiar patterns, high-fidelity detail, generous space, real photos and motion that feels good.
