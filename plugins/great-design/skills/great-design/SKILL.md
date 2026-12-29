@@ -12,7 +12,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 Show the user these, in this order. You do not need to wait for approval.
 
-1. **The brand definition,** in one paragraph.
+1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
 2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
 3. **Every screen:** what each one is for, and how people move between them. For websites, describe the wow experience from start to finish, and what makes it unbelievable.
 
@@ -74,11 +74,17 @@ Take the definition as hints, not literally. A bold design does not mean the bri
 If the user provides a design guideline or toolkit, follow it. Otherwise, create your own based on your research, so that it belongs to this product:
 
 - **Choose where it leans.** It may be fun, sophisticated, clean, minimal, or a mix. If it is not obvious what the user would like, ask them.
-- **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at the best work in this industry and beyond it: Dribbble, leading products, the brands these people already know and trust. Work out why it is beautiful. Never steal or copy.
-- **Let the colours come from the product and its industry.** They should feel at home there, and look clean and professional. Focus and alert colours belong to the same family as the rest.
+- **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at this industry to learn what everyone already does. Take your inspiration from beyond it: Dribbble, leading products, film, art, fashion, places. Work out why it is beautiful. Never steal or copy.
+- **Let the colours come from your idea, not from what the industry always uses.** They should look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 
-**Commit to one bold direction before you make the look book, and give it a name.** Write down the look that anyone would expect for this product, then choose something else that still fits the brand. Decide the one thing that people will remember, and show it on every screen.
+**Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new, so none of your ideas can be a version of that look.
+
+**Start each idea from a different thought, not a different background.** Think about the problem, the feeling, and what the product really does for people. If your ideas are the same picture in different colours, you only have one idea.
+
+**Commit to the boldest idea that still makes sense for the brand, and give it a name.** Do not choose the safest one, or the easiest one to lay out. Decide the one thing that people will remember, and show it on every screen.
+
+**Cover up the logo.** If the design could belong to any other brand in this industry, start again.
 
 **The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
