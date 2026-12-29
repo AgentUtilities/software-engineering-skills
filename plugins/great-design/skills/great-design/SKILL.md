@@ -64,6 +64,10 @@ If the user gives a brand or a design language, follow it and fill its gaps in t
 - a polished, modern SaaS product, good enough to sit beside the best ones you know
 - something quieter and more minimal, carried by type, space and the user's colours
 
+### Take inspiration, never copy
+
+Before you design, look at how the best current work handles this kind of screen: Dribbble, Mobbin, Behance and leading products, if you can reach them. Note what makes each one good: its spacing, softness, proportions, use of colour, small details. Then design your own. Never steal or copy a layout, an illustration, a brand or a distinctive idea. If a search shows only concept art that would not work with real data, take the finish and leave the rest.
+
 ### Do not make it look like a thing
 
 Fitting the job means the right information, in the right order, with the right controls. It does not mean copying objects from that job.
@@ -79,8 +83,10 @@ Aim for high fidelity: crisp, precise and rich at 4K, good enough to post on Dri
 - **Type:** a well-made typeface, loaded properly, not the system default. Few sizes, with a clear jump between them. Figures that line up in columns.
 - **Surfaces:** a soft background with cleaner surfaces on it, fine borders, and gentle shadows only on things that float. One corner radius family.
 - **Space:** the first thing people should feel. Generous margins, room around what matters, one spacing scale, and edges that line up across the whole page. Fewer things, larger, beats more things, smaller.
-- **Clarity:** a strong difference between primary, secondary and quiet elements, so the eye never has to search.
-- **Sharpness:** dark, confident text, never pale grey on grey. Borders of 1 px in place of soft, blurry shadows. Everything on whole pixels. Vector icons, photos at twice their display size or more, and icons centred by eye with their text.
+- **Guide the eye gently.** No harsh design or harsh contrast. Use position, size, space and soft colour to lead people to what matters, before you use a dark fill, a heavy line or a loud colour. The eye should land in the right place without being pushed.
+- **Selected and active items** get a soft tint from the palette, and slightly stronger text or icon. Never a black or near-black block, and never a dark outline.
+- **Lines whisper.** Use space first, then a small change of background, then a line. A line is only just darker than the surface it is on. Do not put dark outlines around buttons, cards, inputs or dialogs.
+- **Sharpness:** this comes from precision, not from heavy contrast. Text is a deep, softened tone of the palette, not pure black, and still easy to read. Shadows are faint and only on things that float. Everything on whole pixels. Vector icons, photos at twice their display size or more, and icons centred by eye with their text.
 - **Detail:** avatars, status marks, charts, empty states and selected rows get as much care as the headline.
 - **Depth and variety:** give the page a clear lead, and change the scale and the kind of thing people look at: a photo, a chart, a face, a short line of text. An even grid of similar rows and cards is what makes a page feel flat.
 
@@ -91,7 +97,7 @@ Avoid what looks generated: purple or blue gradients, gradient text, glows, fros
 - Choose one palette in which every colour belongs. Take the accent, focus, selected and link colours from the brand, or from the same family. A warm brown page with bright blue highlights is wrong.
 - Tune the alert colours to the palette too: same warmth, same strength. They must still read as success, warning and danger.
 - Choose the palette for this product and its people. Do not settle for the first one that comes to mind: dark green or teal on off-white, with rounded white cards, is becoming as common as purple gradients.
-- Mostly neutral. Strong colour is for what matters most right now. If two things compete, make one quieter.
+- Mostly neutral and soft. A strong, filled colour is for the one main action, and small touches of it for what matters most right now. If two things compete, make one quieter.
 - Never use colour alone. Add an icon, a shape or a word.
 
 ## 6. Images and other media
@@ -172,9 +178,10 @@ Your first version is a draft. Do at least three rounds:
 2. Glance at it for five seconds as a stranger who has never seen it. What question does this page answer? What matters most? What would you press? If any answer is slow, or needs you to work out an idea, simplify the idea.
 3. Ask of each device: is this what they need *there*?
 4. Judge it as a picture, apart from how it works. Put it beside the best product you know. What looks cheaper, and why?
-5. Zoom in to 200%. Look at spacing, alignment, edges, icons and text. Fix everything that is slightly off.
-6. Play with it. Record the most used action and look at it frame by frame. Is anything stiff, abrupt or dead to the touch?
-7. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
-8. Write down the three weakest things and fix them. For clutter, remove. For flatness, look again at the lead, the scale, the space, the media, the colour and the motion. Do not reach for a concept. Delight never costs clarity: if an idea makes the page slower to understand, drop it.
+5. Squint at it, or blur the picture. Only the most important thing should stand out. If a selected item, a line, an outline or a dark block jumps out first, soften it.
+6. Zoom in to 200%. Look at spacing, alignment, edges, icons and text. Fix everything that is slightly off.
+7. Play with it. Record the most used action and look at it frame by frame. Is anything stiff, abrupt or dead to the touch?
+8. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
+9. Write down the three weakest things and fix them. For clutter, remove. For flatness, look again at the lead, the scale, the space, the media, the colour and the motion. Do not reach for a concept. Delight never costs clarity: if an idea makes the page slower to understand, drop it.
 
 Click through it for real: open, change, save, cancel. Stop when you would be proud to show it, and people would want to play with it.
