@@ -162,6 +162,8 @@ This is for homepages, product pages, and any other page that has to win people 
 
 **Be generous with animation here.** Let the product move, react and show what it can do as people scroll and explore. If the page is just as good as a still picture, it is not finished.
 
+**On product pages, animations tend to make things feel sleek.** If the goal is to look sleek, use animations and transitions heavily to show the beauty. Do not be scared to create something new.
+
 ## Make it clear
 
 Showing what matters most right now does not mean driving the user's attention to one specific point. Every user is different. Give them the tools to see what is important to them, and raise the information that is genuinely important. That is what delights them.
@@ -179,6 +181,7 @@ Showing what matters most right now does not mean driving the user's attention t
 
 Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, it is normal to reduce the content the user sees, to focus on what is important. Do not squeeze the desktop page into one long column.
 
+- On websites, the navigation should stay fixed to the top of the browser most of the time. It is very rare that it should not.
 - In web apps, prefer vertical navigation on larger screens.
 - On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
 - Use the whole screen, unless that hurts the experience.
