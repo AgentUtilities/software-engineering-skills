@@ -15,7 +15,7 @@ Do design work in Claude Design, before you write the real code. Look for it in 
 1. Start with artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
 2. Give the user the link as soon as there is something on it.
 3. Improve the artboards until they pass section 9. They are HTML, so open their files in a headless browser to take pictures of them.
-4. Then build the real thing to match. If the design changes while you build, update the artboards.
+4. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
 
@@ -66,11 +66,12 @@ Avoid what looks generated: purple or blue gradients, gradient text, glows, fros
 
 - **Web apps on desktop:** navigation goes down the left side, not across the top. Icon and label for each item.
 - **Tablet:** the same sidebar, or a narrow rail of icons with small labels.
-- **Phone:** navigation is a bar at the bottom, near the thumb, with three to five items. The main action is at the bottom too. Nobody should have to reach for the top.
+- **Phone:** navigation is a bar at the bottom, near the thumb, with three to five items. The main action is at the bottom too. Nobody should have to reach for the top, except for Back.
 - **Use the whole screen.** Do not centre an app in a narrow column with empty sides. Give the space to information that helps. Limit the width only for reading and for forms.
 - **One page, one job.** Use tabs or a sub-navigation for areas with several parts, such as settings.
-- **One main button** on a page: the action that matters most right now. A second one, such as creating something new, is allowed if it is clearly quieter. Do not repeat the same button on every row: open the row, or show its action when it is selected.
-- **Create and edit in a dialog**, never inline. On a phone it becomes a sheet or a full screen. Put the cursor in the first field, let Escape close it, and return focus to where it was.
+- **One main button** on a page: the action that matters most right now. A second one, such as creating something new, is allowed if it is clearly quieter. An open dialog has its own main button. Do not repeat the same button on every row: open the row, or show its action when it is selected.
+- **Few panels.** If a page needs more than about three, or a side column stacks several, move the least urgent to its own page.
+- **Create and edit in a dialog**, never inline. A decision that takes one tap, such as approve, needs no dialog: do it, and offer Undo. On a phone it becomes a sheet or a full screen. Put the cursor in the first field, let Escape close it, and return focus to where it was.
 - **Let it breathe.** Group with space first, then alignment, then a line or a surface. More space between groups than inside them. Too much space is also a fault.
 
 On a phone:

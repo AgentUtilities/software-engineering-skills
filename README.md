@@ -14,8 +14,9 @@ For Claude Code, and other agents that read [Agent Skills](https://agentskills.i
 | --- | --- |
 | **[keep-me-up-to-date](plugins/keep-me-up-to-date)** | Your agent sends pictures and short updates while it works, and so do its subagents. You and your main agent see a wrong turn while it is still cheap to fix, so you can trust subagents with more. |
 | **[isolate-my-agents](plugins/isolate-my-agents)** | Subagents work on their own from a complete spec, without your whole conversation. They need less help, cost less, and can run on smaller models. |
+| **[great-design](plugins/great-design)** | Interfaces that are beautiful, calm and clear, with a design of its own for desktop, tablet and phone. |
 
-They work well together: one gives a cheaper agent clear direction, and the other lets your main agent correct it early.
+`isolate-my-agents` and `keep-me-up-to-date` work well together: the first gives a cheaper agent clear direction, and the second lets your main agent correct it early.
 
 Each skill is separate. Install only the ones you want.
 
@@ -27,6 +28,7 @@ Each skill is separate. Install only the ones you want.
 claude plugin marketplace add AgentUtilities/software-engineering-skills
 claude plugin install keep-me-up-to-date@software-engineering-skills
 claude plugin install isolate-my-agents@software-engineering-skills
+claude plugin install great-design@software-engineering-skills
 ```
 
 Then start a new session.
@@ -39,9 +41,10 @@ Paste this into your agent:
 Install the skills for me from
 https://github.com/AgentUtilities/software-engineering-skills
 
-1. Copy these two folders to the place where you load skills from, for all my projects:
+1. Copy these three folders to the place where you load skills from, for all my projects:
    plugins/keep-me-up-to-date/skills/keep-me-up-to-date
    plugins/isolate-my-agents/skills/isolate-my-agents
+   plugins/great-design/skills/great-design
 2. Add these lines to your own global instructions file:
    "Follow the keep-me-up-to-date skill on every task, and give it to any subagents."
    "Follow the isolate-my-agents skill every time you start a subagent."

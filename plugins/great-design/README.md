@@ -1,0 +1,22 @@
+# great-design
+
+Interfaces that are beautiful, calm and clear: one job per page, few words, room to breathe, and a design of its own for each device.
+
+## What it does
+
+- **Starts in Claude Design.** Artboards for desktop, tablet and phone come first, then the real page to match.
+- **Puts what matters now first,** and works out what the person needs on each device.
+- **Shows information in the form that fits it,** such as a timeline, a chart or an icon, with no legends or explanations.
+- **Uses one palette and one icon pack.** It never draws its own icons.
+- **Tests with difficult data** on every screen size, looks at the result, and does it again.
+
+It loads by itself when you ask for anything a person will look at or click.
+
+## Install
+
+```sh
+claude plugin marketplace add AgentUtilities/software-engineering-skills
+claude plugin install great-design@software-engineering-skills
+```
+
+It uses Claude Design when your session can reach it. If not, it tells you, and designs in the browser.
