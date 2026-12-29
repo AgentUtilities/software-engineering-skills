@@ -61,6 +61,8 @@ If the project already has user stories, use them. If not, write the few key jou
 
 Then decide which pages the flows need. No page should feel busy, and each one answers one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
 
+**Realistically, a page should have one thing to do.** A home page should drive people to do the thing that the product solves, and its header and call to action should be about that one problem. It is different if the product truly solves lots of things.
+
 Keep each flow and page to viewing and acting on one subject, or one list of subjects, at a time. A dashboard may go wider when its purpose is to show overall performance. Too many data points, or too many different data sets and components together, confuse people.
 
 ## 3. Build
