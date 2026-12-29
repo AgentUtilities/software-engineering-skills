@@ -96,6 +96,14 @@ Use sample data that is large, messy and never the perfect case: very short and 
 
 Expect gaps too: no photo, a blank reading, no email or phone number. The design should still look intended, be honest about what is missing, and help people carry on.
 
+## Keep it tidy and smooth
+
+- **Look for poor practice:** overlaps, text that breaks badly across lines, and anything misaligned or cut off.
+- **Separate sections cleanly.** Build on contrast, clarity and spacing between them, so that users always know where they are.
+- **Scale is important.** Aim for a screen that makes the information clearer, not a bustling, chaotic one with no clues about where to look.
+- **Make navigation, scrolling and changes of state feel smooth.** CSS transitions, animations and translates can help.
+- **Remove anything that jumps or jerks,** such as a scrollbar that appears and moves the page, or content that shifts as it loads.
+
 ## Iterate until it is incredible
 
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well. Then ask:
