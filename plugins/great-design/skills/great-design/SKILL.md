@@ -59,8 +59,15 @@ Design the screens from the language and the flows, so that each step leads natu
 - **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
 - **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong.
 - **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
-- **Use motion to make it feel alive,** sparingly, where it helps. It should never feel over-engineered.
 - **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
+
+## Make it feel alive
+
+Use motion design and animation to make the page feel reactive. Button presses, hovers and transitions make the page feel alive. A reactive page delights the user and feels responsive, which helps with overall satisfaction.
+
+There is such a thing as overuse, but animations that respond to the user's input, or signify new data, usually make sense.
+
+Claude Design artboards are still pictures, so make sure that the motion is in the real build. Respect people who ask their device for less motion.
 
 ## Make it clear
 
@@ -88,11 +95,11 @@ Expect gaps too: no photo, a blank reading, no email or phone number. The design
 
 ## Iterate until it is incredible
 
-The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Then ask:
+The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well. Then ask:
 
 - Is it beautiful, or only tidy? Would someone share it?
 - Do I know at a glance where to look and what to do? Does anything on the page answer a different question?
 - Does it belong to this product, or could it be any app?
-- Does it feel good to use?
+- Does it react to everything I do, and feel good to use?
 
 Improve the weakest answer, and look again. Stop when you are proud of it.
