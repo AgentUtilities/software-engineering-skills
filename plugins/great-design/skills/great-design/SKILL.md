@@ -13,7 +13,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph.
-2. **The brand look.** A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
+2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
 3. **Every screen:** what each one is for, how people move between them, and where the wow moments are.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
@@ -82,9 +82,11 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel.
 
-**Use an image generator, if you can, to create a few ideas for the look book.** Make them really different from each other, show them to the user with your recommendation, and build on the strongest. If you do not have an image generator, warn the user that the results are better when you have access to one.
+**Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest.
 
-**If the image generator fails or is overloaded, try again.** If it still does not work, tell the user, and make the look book as an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
+**Use a fallback only if there is no image generator, or it still does not work after you try again.** The fallback is an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
+
+**If you use the fallback, tell the user.** Say that the look book was made without an image generator, why, and that the result may not be as good.
 
 **Design the brand look as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
 
