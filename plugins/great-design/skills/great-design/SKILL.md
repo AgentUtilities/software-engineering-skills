@@ -15,10 +15,11 @@ Simple is where you start, not the standard you stop at. The standard is familia
 Do design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`, then `create_from_type`, and follow the instructions that come back.
 
 1. Start with the visual identity (section 2), and show it to the user.
-2. Make artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
-3. Give the user the link as soon as there is something on it.
-4. Improve the artboards until they pass section 11. They are HTML, so open their files in a headless browser to take pictures of them.
-5. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
+2. Map the key journeys (section 3), so that you know which screens and states you need.
+3. Make artboards, even rough ones: each main screen on desktop, tablet and phone, and the main dialog. Do not build the page first and copy it into artboards afterwards.
+4. Give the user the link as soon as there is something on it.
+5. Improve the artboards until they pass section 11. They are HTML, so open their files in a headless browser to take pictures of them.
+6. Then build the real thing to match. Reuse the artboards' markup and styles. If the design changes while you build, update the artboards.
 
 If the project has a design system, use it. If your account has a default one for a different brand, leave it out. If you cannot reach Claude Design, tell the user, and design in the browser instead.
 
@@ -56,6 +57,18 @@ Write down the answers before you draw:
 - **What does their day feel like?** Their job, their mood when they open this, the device in their hand, their light and noise. Let that decide what comes first, how dense the page is, how large things are, and its tone and colour.
 - **What do they do most here?** Make that the smoothest and most satisfying thing on the page.
 - **What can go?** Move it to another page, a tab or a dialog, or drop it.
+
+### Map the key journeys
+
+If the project already has user stories or journeys, use them. If not, write the few that matter most, before you design any screen. Keep each one short:
+
+- **Start:** who it is, what brought them here, and what they want
+- **Steps:** what they see, decide and do, in order
+- **Good outcome:** how it ends well, how they know, and what they naturally do next
+- **Blockers:** what could stop them, and how the design helps them past it
+- **Exits:** where they might leave, change their mind or be interrupted, and how they pick it up again
+
+Then design the journey, not separate screens. Each step should lead to the next, and every blocker and exit needs an answer in the design. Put the journeys on the canvas beside the screens.
 
 ## 4. Make it beautiful
 
@@ -105,7 +118,7 @@ Heavy text is hard work. Where a picture is what people would really look at, sh
 - **Use images where the job has them:** a photo of the fault, the product, the place, the dish, the person. Also maps, video stills, audio waveforms, document previews and signatures.
 - **Use placeholder photos while you design,** from a free source. Download them, and look at each one: it must show the right subject, and look as if a real user could have taken it. A wrong or random photo is worse than none.
 - Give photos room and a consistent crop. Keep text off them, or make sure that it stays readable. Write alternative text.
-- Design for a missing, dark or badly cropped photo too.
+- Design for a dark or badly cropped photo too, and for none at all.
 - Do not add stock photos as decoration.
 
 ## 7. Icons
@@ -166,6 +179,10 @@ Before you write a title or a big number, ask what kind of information it is, an
 - **Finish well.** Give the good outcomes, such as an empty queue, a paid bill or a full rota, a moment that feels earned.
 - **Everything that looks clickable works.**
 - **Use difficult data:** names of 2 characters and of 60, a long word with no spaces, other alphabets, zero, one and far too many items, missing values, very large numbers, late and failed things. Decide what wraps, what shortens and what scrolls. Design the empty state.
+- **Expect missing data.** Real records have gaps: no photo, a blank reading, no email or phone number. For each piece of information, decide what the page does without it.
+  - The layout still looks intended, not broken.
+  - Missing, zero, still loading and failed are different things, and people can tell them apart. Never invent a value or let a gap pass as a real one.
+  - If the gap blocks the user, offer the way forward: add it, ask for it, or use another route. If it does not matter to them, leave it out quietly.
 - Text contrast is at least 4.5 to 1. Everything works from the keyboard. Nothing scrolls sideways or overlaps.
 
 ## 11. Look, and do it again
@@ -182,4 +199,4 @@ Your first version is a draft. Do at least three rounds:
 8. Look at each title, large number and block of text. Would a chart, icon or other component say it faster?
 9. Write down the three weakest things and fix them. For clutter, remove. For flatness, look again at the lead, the scale, the space, the media, the colour and the motion. Do not reach for a concept. Delight never costs clarity: if an idea makes the page slower to understand, drop it.
 
-Click through it for real: open, change, save, cancel. Stop when you would be proud to show it, and people would want to play with it.
+Walk through each journey for real, including its blockers and exits, and with data missing. Stop when you would be proud to show it, and people would want to play with it.
