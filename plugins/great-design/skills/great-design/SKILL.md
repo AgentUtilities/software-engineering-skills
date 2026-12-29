@@ -57,6 +57,8 @@ Show the brand definition and the language to the user with a picture, ask "Does
 
 ## 2. Create the flows
 
+**If the user asks for a design that isn't a specific page,** like "design a web app" or "design our website", assume they mean multiple screens. Decide at the start what those screens will be, and design their flow. If the user specifically asks for a single one, you know the answer.
+
 If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
 
 Then decide which pages the flows need. No page should feel busy, and most answer one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
