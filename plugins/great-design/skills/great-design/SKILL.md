@@ -10,7 +10,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 Design is subjective, but beautiful design balances four things:
 
-- **Importance:** what matters most is what people see first.
+- **Importance:** genuinely important information is raised, and the rest is easy to find.
 - **Clarity:** nobody has to work anything out.
 - **Visual fidelity:** every detail is polished, crisp and considered.
 - **Feedback:** the interface responds to everything people do.
@@ -70,6 +70,8 @@ There is such a thing as overuse, but animations that respond to the user's inpu
 Claude Design artboards are still pictures, so make sure that the motion is in the real build. Respect people who ask their device for less motion.
 
 ## Make it clear
+
+Showing what matters most right now does not mean driving the user's attention to one specific point. Every user is different. Give them the tools to see what is important to them, and raise the information that is genuinely important. That is what delights them.
 
 - **Show, do not explain.** Avoid legends and short explanatory text unless they are really needed. Let the visuals describe what is happening.
 - **Keep it uncluttered,** with few buttons and few things to look at or do at once.
