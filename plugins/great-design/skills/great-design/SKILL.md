@@ -15,8 +15,9 @@ The user should look at it and think: "That's incredible." And straight after: "
 Show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
-2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: the fonts, colours, language, motif, imagery, and how things move.
-3. **Every screen:** what each one is for, and how people move between them. For websites, describe the wow experience from start to finish, and what makes it unbelievable.
+2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
+3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what changes, and how it ends.
+4. **Every screen:** what each one is for, and how people move between them.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
@@ -94,13 +95,18 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel.
 
-**Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest.
+**Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
 
 **Use a fallback only if there is no image generator, or it still does not work after you try again.** The fallback is an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
 
 **If you use the fallback, tell the user.** Say that the look book was made without an image generator, why, and that the result may not be as good.
 
-**Design the look book as a beautiful file that captures how the brand should look.** Not just a colour palette, but the fonts, the language, the motif, and everything that instructs the brand.
+**Design the look book as a beautiful file that captures how the brand should look.** It needs both of these:
+
+- **A collage of the feel:** the images, textures, materials, places and objects that capture the brand.
+- **The brand itself:** colour swatches, typography, the look and feel, the vibe, and a wordmark or logo. Include any other marks that you will continue to use to make it memorable.
+
+**Carry the logo and marks through the whole design,** so that people remember them. If the business already has a logo, keep it.
 
 **It must include an image of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
 
@@ -180,11 +186,21 @@ This is for homepages, product pages, and any other page that has to win people 
 
 **It has to be genuinely wow, not "oh, ok".** Imagine someone seeing it for the first time. If they would nod and scroll on, push the idea further or replace it.
 
-**Build the experience first, and give it the most time.** Then go through it as a visitor would, and ask again: "wow", or "oh, ok"?
+**Storyboard the experience before you build it,** frame by frame. If the frames only show words, or something talking about the product, it is not an experience yet. Think again.
+
+**Build what the storyboard shows first, and give it the most time.** Then go through it as a visitor would, and ask again: "wow", or "oh, ok"?
 
 **Be generous with animation here.** Let the product move, react and show what it can do as people scroll and explore. If the page is just as good as a still picture, it is not finished.
 
 **On product pages, animations tend to make things feel sleek.** If the goal is to look sleek, use animations and transitions heavily to show the beauty. Do not be scared to create something new.
+
+## Make apps magical
+
+**Find the thing that people love most in the product,** the reason they open it, and give it the most remarkable experience in the app.
+
+**Think about what makes that thing special in real life, and bring that feeling to the screen.** Never leave it as just a small picture in a list.
+
+**Keep the everyday tasks around it quick and simple.** The magic belongs to the thing that people love, not to every button.
 
 ## Make it clear
 
