@@ -25,6 +25,8 @@ The user should look at it and think: "That's incredible." And straight after: "
 | A web app, phone app, dashboard or tool | [apps.md](apps.md) |
 | Any of these, or a component on its own | [components.md](components.md) and [animations.md](animations.md) as well |
 
+Leave [polish.md](polish.md) until your first version works. It is for finishing the design, not for having the idea.
+
 If the user only asks for a component, skip these steps. For everything else, show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
@@ -50,22 +52,20 @@ Then build one screen, look at it, and make it incredible before you start the n
 
 ## What to aim for
 
-Design is subjective, but beautiful design balances four things:
+Beautiful design balances four things:
 
 - **Importance:** genuinely important information is raised, and the rest is easy to find.
 - **Clarity:** nobody has to work anything out.
 - **Visual fidelity:** every detail is polished, crisp and considered.
 - **Feedback:** the interface responds to everything people do.
 
-Design should be clean, modern and serve its purpose. It uses its space cleanly, looks beautiful and guides people through. It does not follow fads or hyped styles, unless the user explicitly asks for one.
+Design should be clean, modern and serve its purpose. It uses its space cleanly, looks beautiful and guides people through.
 
-This is direction, not a recipe. It does not tell you what the design looks like, because that comes from the product, its industry and its people. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
+This is direction, not a recipe. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
 
 ## Work for the user
 
-You are working for the user. If you need to ask something, ask it at the start. If not, continue until the work is finished, unless they ask you to stop.
-
-If the answer is obvious, do not ask. When you do ask, always give the user some options, and make them really different from each other. Make it as easy as possible to answer without typing, and put your recommendation first. In Claude Code, use the question tool.
+If you need to ask something, ask it at the start. Give a few really different options that are easy to answer, with your recommendation first. If the answer is obvious, carry on until the work is finished.
 
 **Be honest about your limitations.** If something stops you from doing your best work, such as fonts that you cannot load, or a browser that will not open, tell the user, rather than continuing.
 
@@ -73,166 +73,90 @@ If the answer is obvious, do not ask. When you do ask, always give the user some
 
 Do all design work in Claude Design, before you write the real code. Look for it in your tools, including deferred ones: call the artifacts `guide` tool with intent `design`. Share the link early.
 
-Claude Design is not available outside Claude. If you do not have it, still create a visual design language and approach that you can look at and verify, before you dive into the build.
+Claude Design is not available outside Claude. If you do not have it, still create a visual design language that you can look at, before you dive into the build.
 
 ## 1. Design the language
 
-Start with who this is for: their job, their situation, and the hardware they are likely to use.
+Start with who this is for: their job, their situation, and the hardware they are likely to use. Then work out what the business is, what its priorities are, and what kind of brand it is.
 
-It often helps to work out what the business is, what its priorities are, and what kind of brand it is. Look for that first, and ask only if you cannot tell.
+**Write a brand definition, one paragraph long.** Say who the business is, what matters to it, and how it should look and feel. Take it as hints, not literally.
 
-**Write a brand definition, one paragraph long.** Say who the business is, what matters to it, and how it should look and feel. It influences everything that comes after it: the language, the flows and the build.
+**If the user provides a design guideline or toolkit, follow it. Otherwise, create your own.** Start fresh: use their current site and files for facts about the business, not for the look, and do not borrow an existing theme or design system.
 
-Take the definition as hints, not literally. A bold design does not mean the brightest colour in the world, unless that makes sense.
+**Take inspiration from beyond the industry:** Dribbble, leading products, film, art, fashion, places. Work out why it is beautiful, and say what you took from it. Never steal or copy.
 
-**Do not use any themes, design systems or guidelines, online or locally through source material, unless the user explicitly states it.**
-
-**If the user asks for a design and has not specified a design system, do not take inspiration from their current public site or files.** A redesign is a user requesting a new take on their product, so do not look at their current designs. You can still read their site for facts about the business.
-
-If the user provides a design guideline or toolkit, follow it. Otherwise, create your own based on your research, so that it belongs to this product:
-
-- **Choose where it leans.** It may be fun, sophisticated, clean, minimal, or a mix. If it is not obvious what the user would like, ask them.
-- **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at this industry to learn what everyone already does. Take your inspiration from beyond it: Dribbble, leading products, film, art, fashion, places. Work out why it is beautiful. Never steal or copy.
-- **Choose colours for the brand, not because the industry always uses them.** They should look clean and professional. Focus and alert colours belong to the same family as the rest.
-- **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
-
-**Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new, so none of your ideas can be a version of that look.
-
-**Start each idea from a different thought, not a different background.** Think about the problem, the feeling, and what the product really does for people. If your ideas are the same picture in different colours, you only have one idea.
-
-**Commit to the boldest idea that still makes sense for the brand, and give it a name.** Do not choose the safest one, or the easiest one to lay out. Decide the one thing that people will remember, and show it on every screen.
-
-**Cover up the logo.** If the design could belong to any other brand in this industry, start again.
-
-**The typeface is one of the biggest parts of the brand.** Choose it for its character, never because it is already installed or is the usual choice. Look through a real font library, load the one that fits, and check that it shows on the real page.
-
-**The look book defines the entire visual direction, so it must be stunning.** Any failure here will result in a poor output. Open it and look at it as the user would. If it does not look stunning, do it again before you go any further.
-
-**The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel.
+**Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new.
 
 **First, think of three different primary colours that could represent the brand:** a safe one, a subtle one, and one that pushes the boundaries. Use each one as the inspiration for its own look book idea.
 
-**Make the look book with an image generator.** Create the three ideas, make them really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
+**Make each idea as its own picture, with an image generator.** Start each one from a different thought about the problem, the feeling, and what the product really does for people. Let each have its own medium, composition and mood, as if a different designer had made it.
 
-**Make each idea as its own picture.** Ideas that share one picture end up sharing one style. Let each one have its own medium, composition and mood, as if a different designer had made it.
+**Look at all three, then commit to the boldest idea that still makes sense for the brand, and give it a name.** Decide the one thing that people will remember, and show it on every screen.
 
-**Save your images for the storyboard and the page ideas.** Make each look book idea once. Do not remake one only to fix small text, because the real page will have real text.
+**The typeface is one of the biggest parts of the brand.** Choose it for its character. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
-**Use a fallback only if there is no image generator, or it still does not work after you try again.** The fallback is an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
+**The look book defines the entire visual direction, so it must be stunning.** Open it and look at it as the user would. It needs both of these:
 
-**If you use the fallback, tell the user.** Say that the look book was made without an image generator, why, and that the result may not be as good.
-
-**Design the look book as a beautiful file that captures how the brand should look.** It needs both of these:
-
-- **A collage of the feel:** the images, textures, materials, places and objects that capture the brand.
+- **A collage of the feel:** the images, textures, materials, places and objects that capture the brand. Fill it with life: people, places, light, colour and emotion.
 - **The brand itself:** colour swatches, typography, the look and feel, the vibe, and a wordmark or logo. Include any other marks that you will continue to use to make it memorable.
 
-**The look book is about how the brand feels to people, not how the product works.** Fill it with life: people, places, light, colour and emotion. It is not a technical drawing or a specification sheet, so leave out captions, codes, measurements and figure numbers.
+**The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel, and carries the logo and marks with it. If the user has already provided a logo, use it.
 
-**Carry the logo and marks through the whole design,** so that people remember them. If the user has already provided a logo, use it.
+**Cover up the logo.** If the design could belong to any other brand, start again.
 
-**It must include an image of what the brand should feel like.** Anything generic is not acceptable: if the guidelines could belong to another brand, do them again before you design a single screen.
+Show the look book to the user with the brand definition, ask "Does this look right?", and carry on while they look.
 
-Show it to the user with the brand definition, ask "Does this look right?", and carry on while they look.
+**If there is no image generator, or it still does not work after you try again,** make the look book as an HTML file with real typefaces and real photos. Tell the user why, and that the result may not be as good. Never generate pictures with code, such as Python or hand-written SVG.
 
 ## 2. Create the flows
 
-**If the user asks for a design that isn't a specific page,** like "design a web app" or "design our website", assume they mean multiple screens. Decide at the start what those screens will be, and design their flow. If the user specifically asks for a single one, you know the answer.
+**If the user asks for a design that isn't a specific page,** like "design a web app" or "design our website", assume they mean multiple screens. Decide at the start what those screens will be, and design their flow.
 
-If the project already has user stories, use them. If not, write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. Put them on the canvas.
+Write the few key journeys: how people start, what they do, the good outcome, what could block them, and where they might leave. If the project already has user stories, use them.
 
 **Think about the task at hand: what conventionally makes it difficult to do, and what can make it easier.** You can introduce that in the copy, and even think about how the design can make it feel effortless.
 
-Then decide which pages the flows need. No page should feel busy, and most answer one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
-
-**Realistically, a page should have one thing to do. Do not overload the user with decisions.** How much a page takes on depends on what you are building, so follow its file.
-
-Separate the concerns. Users will make up their own minds, and spacing and clear differences between the parts help them find what they want.
-
-Keep each flow and page to viewing and acting on one subject, or one list of subjects, at a time. Too many data points, or too many different data sets and components together, confuse people.
+**Realistically, a page should have one thing to do.** Keep each one to a single subject, and give anything else its own section, tab or page. How much a page takes on depends on what you are building, so follow its file.
 
 ## 3. Build
 
-**Use an image generator to create page ideas before you build them.** Take them as inspiration, never certainty. Keep what makes them beautiful: the composition, scale, imagery and mood.
+**Use an image generator to create page ideas before you build them.** Take them as inspiration, never certainty. Keep what makes them beautiful: the composition, scale, imagery and mood. The flows decide the content, the words and what is easy to use.
 
-**A beautiful picture is not always a good experience.** Image generators do not know what people need to do. The flows decide the content, the words, the navigation and what is easy to use, so leave out anything in the picture that gets in the way.
+Images can cost the user money, so make one good idea for each important page.
 
-Images can cost the user money, so make one good idea for each important page, not every page.
-
-Design the screens from the language, the flows and the page ideas, so that each step leads naturally to the next. Then build the real thing to match. The rest of this page is what to aim for while you do.
+Design the screens from the language, the flows and the page ideas, so that each step leads naturally to the next. Then build the real thing to match.
 
 ## Make it beautiful
 
 **A beautiful thing is made up of a lot of great things working together.** Each component of something beautiful feels great.
 
-**Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Keep it familiar to use, and go further with the composition, type, imagery and detail, until it could only belong to this product.
+**Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Go further with the composition, type, imagery and detail, until it could only belong to this product.
 
-**Designs should feel unique.** You do not have to change the landscape, but each design should feel beautiful, and different every time. Let what makes it unique run through the whole design, not just one picture at the top.
+**Designs should feel unique.** Each design should feel beautiful, and different every time. Let what makes it unique run through the whole design, not just one picture at the top.
 
-**Some designs may make you want to think outside the box.** If the user has not given you a clear outline of what the page does, have a bit of fun and try something different. That does not mean chaos. Explore what the page's questions really mean, and how you could answer them in novel, interesting ways that make the user say "That's awesome, that helps me." Equally, the design may not need it.
+**Think outside the box, and have a bit of fun.** Explore what the page's questions really mean, and how you could answer them in novel, interesting ways that make the user say "That's awesome, that helps me." Sometimes it will feel right to create something completely unique, abstract and incredible.
 
-**Sometimes, it might feel right to create something completely unique, abstract and incredible.** This may be apparent in the user's prompt, but it can also come from the general feel. Something that demands attention, like a presentation, something playful, or something beautiful and sophisticated should command a truly unique experience.
+**Something conventionally dull may be beautiful,** or thoughtful, if it is created with care and happiness. Character, and understanding of the audience, can make a world of difference.
 
-**Sometimes, something may not obviously stand out as needing something beautiful,** but it may present itself in a different way. Something conventionally dull may be beautiful, or thoughtful, if it is created with care and happiness.
-
-**The user's intentions may not always be obvious,** so it is best to think through what they are truly looking to design. A simple, unthoughtful design is never the right answer. Character, and understanding of the audience, can make a world of difference.
-
-**Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, but it must be related to the product and analysed heavily. No abstract art is acceptable until you have looked at it and checked it for failures.
+**Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, when it is related to the product and you have checked it closely.
 
 - **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
-- **Direct attention gently.** Use colour, design and layout to lead the eye. Nothing harsh, and nothing competing. Use colour sparingly, where it means something.
-- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text, titles or big numbers. Choose what fits the information, and keep to the few that the page needs. Use good placeholder images where images belong. It is acceptable to find, create or generate material that can be used. Use real images in the product itself, not only in the guidelines. If one fails, try again.
-- **Make people want to play with it.** Delightful means reactive, beautiful and modern. Simple is not enough by itself, and chaos is not the answer: thoughtful and polished is.
-- **Avoid AI clichés,** such as purple and blue gradients, unless they suit the brand.
-- **Do not fall back on your own habits.** Cream paper backgrounds, one italic serif word in a headline, and tiny typewriter-style labels are what AI makes when it stops thinking. If you used them last time, choose something else.
-- **Use words that a normal visitor would say.** Never invent codes, readings or technical labels to make a page look clever.
+- **Direct attention gently.** Use colour, design and layout to lead the eye.
+- **Use the right media.** Photos, charts, maps, icons and other components often say it better than text. Find, create or generate what you need, and use real images in the product itself.
+- **Make people want to play with it.** Delightful means reactive, beautiful and modern.
+- **Use words that a normal visitor would say.**
+- **Do not fall back on your own habits.** Purple gradients, cream paper backgrounds, one italic serif word in a headline, and tiny typewriter-style labels are what AI makes when it stops thinking.
 
 ## Make it feel alive
 
 **Almost everything needs some form of animation.** Read [animations.md](animations.md) before you plan the design, not after it is built.
 
-## Make it clear
-
-Showing what matters most right now does not mean driving the user's attention to one specific point. Every user is different. Give them the tools to see what is important to them, and raise the information that is genuinely important. That is what delights them.
-
-- **Show, do not explain.** Avoid legends, short explanatory text, status pills and pulsating dots or elements unless they are genuinely useful. Let the visuals describe what is happening.
-- **Keep it uncluttered,** with few buttons and few things to look at or do at once.
-- **Use patterns people already know for everyday things,** such as menus, forms and search. Be original in the rest of the experience.
-- **Use modals sparingly,** for confirmations and light information, but never as a way of navigation. Too much context on a modal can be incredibly bad for the user, so never use one to show more than simple information.
-- **Make small edits in a dialog,** not inline. Give anything bigger its own page.
-- **Use icons well.** People understand them faster than text. Take them only from an established icon pack, and never draw your own. An icon button with no text is usually slow to understand.
-- **Prefer vertical lists,** unless the information suits something else, such as a timeline.
-- **Keep contrast right,** so that everything is easy to read, and usable by everyone.
-
-## Design for each device
-
-Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, it is normal to reduce the content the user sees, to focus on what is important. Do not squeeze the desktop page into one long column.
-
-- **If navigation is displayed at the top, always make sure that it follows the user throughout the site and is fixed correctly.** The same goes for navigation at the bottom, unless it is a footer.
-- On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
-- Use the whole screen, unless that hurts the experience.
-
-## Design for real life
-
-Use sample data that is large, messy and never the perfect case: very short and very long text, too many items, none at all.
-
-Expect gaps too: no photo, a blank reading, no email or phone number. The design should still look intended, be honest about what is missing, and help people carry on.
-
-**When there is nothing to show, direct the user to the action that would fill it,** unless being empty is good news. A page of security breaches should not say "Add a breach". It could say that none were found, and lead to the searches that have been run so far.
-
-## Keep it tidy and smooth
-
-- **Look for poor practice:** overlaps, text that breaks badly across lines, and anything misaligned or cut off.
-- **Separate sections cleanly.** Build on contrast, clarity and spacing between them, so that users always know where they are.
-- **Scale is important.** Aim for a screen that makes the information clearer, not a bustling, chaotic one with no clues about where to look.
-- **Make navigation, scrolling and changes of state feel smooth.** CSS transitions, animations and translates can help.
-- **Keep it truthful.** When something changes, check that everything it affects still tells the truth.
-- **Remove anything that jumps or jerks,** such as a scrollbar that appears and moves the page, or content that shifts as it loads.
-
 ## Iterate until it is incredible
 
 **Never hand over a design you have not seen.** If you cannot open the real page, fix that first or tell the user. Do not draw a picture of it instead.
+
+**When your first version works, read [polish.md](polish.md) and go through all of it.** You are not finished until you have.
 
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well.
 
