@@ -163,6 +163,8 @@ Design the screens from the language, the flows and the page ideas, so that each
 
 ## Make it feel alive
 
+**Everything should feel rich, reactive and animated.** Clicks should feel like they physically have feedback, transitions should feel like they truly move, and pop-ups and data moving into the screen should animate.
+
 **Almost everything needs some form of animation.** Read [animations.md](animations.md) before you plan the design, not after it is built.
 
 ## Iterate until it is incredible
