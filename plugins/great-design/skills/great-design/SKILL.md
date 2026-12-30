@@ -14,7 +14,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 **Spend time thinking before you ever build anything.** Each page you build should feel like a masterpiece, so spend adequate time planning and thinking beforehand.
 
-**You have creative freedom, so have fun with it.** The advice here is to help you, not to hold you back. If a wilder idea makes the experience better, follow the idea.
+**Be bold. You have creative freedom, so have fun with it.** The advice here is to help you, not to hold you back. If a wilder idea makes the experience better, follow the idea.
 
 **Then list all the other markdown files in this skill's folder, and read everything that is relevant to your work before you start.** Read every line of each one, not only the first few, and tell the user which ones you are following.
 
@@ -29,14 +29,27 @@ Leave [polish.md](polish.md) until your first version works. It is for finishing
 
 If the user only asks for a component, skip these steps. For everything else, show the user these, in this order. You do not need to wait for approval.
 
-1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
-2. **The look book,** made with an image generator. Three different ideas first, one from each primary colour, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
-3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
-4. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
+1. **The idea,** in writing, before any colours or pictures. See below.
+2. **The brand definition,** in one paragraph, and the obvious look that you will not use.
+3. **The look book,** made with an image generator. Three different ideas first, each from a different feeling, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, marks, and how things move.
+4. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
+5. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
 Then build one screen, look at it, and make it incredible before you start the next. Give every screen the same care as the first.
+
+## Find the idea first
+
+Write all of this out for the user. An idea that you only had in your head does not count.
+
+**Start with the feeling, not a name.** Describe the feeling and the vibe that the product should give off. If the user has not given you a name, do not make one up: call it what it is, such as "the glasses", all the way through.
+
+**Say what the product really does for people.** Not its features: how it changes their day, how it makes them feel, and what it lets them say about themselves.
+
+**Come up with a few bold ideas for the experience,** and make some of them strange. For each one, say what people do, what happens, and why it could only be this product. A colour, a style or a nice picture is not an idea.
+
+**Judge each one honestly: is it wow?** Say what people would tell a friend about it. If you have seen it before, or it would work for another product, throw it away. Keep going until one of them truly excites you, then build everything around it.
 
 ## Build best in class
 
@@ -87,20 +100,20 @@ Start with who this is for: their job, their situation, and the hardware they ar
 
 **Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new.
 
-**First, think of three different primary colours that could represent the brand:** a safe one, a subtle one, and one that pushes the boundaries. Use each one as the inspiration for its own look book idea.
+**Start each look book idea from a different feeling that the product could give people.** Let the feeling choose the colours, the light, the place and the type.
 
 **Make each idea as its own picture, with an image generator.** Start each one from a different thought about the problem, the feeling, and what the product really does for people. Let each have its own medium, composition and mood, as if a different designer had made it.
 
-**Look at all three, then commit to the boldest idea that still makes sense for the brand, and give it a name.** Decide the one thing that people will remember, and show it on every screen.
+**Look at all three, then commit to the boldest idea that still makes sense for the brand.** Decide the one thing that people will remember, and show it on every screen.
 
 **The typeface is one of the biggest parts of the brand.** Choose it for its character. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
 **The look book defines the entire visual direction, so it must be stunning.** Open it and look at it as the user would. It needs both of these:
 
 - **A collage of the feel:** the images, textures, materials, places and objects that capture the brand. Fill it with life: people, places, light, colour and emotion.
-- **The brand itself:** colour swatches, typography, the look and feel, the vibe, and a wordmark or logo. Include any other marks that you will continue to use to make it memorable.
+- **The brand itself:** colour swatches, typography, the look and feel, the vibe, and any marks that you will continue to use to make it memorable. Include a wordmark or logo only if the user has given you a name.
 
-**The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel, and carries the logo and marks with it. If the user has already provided a logo, use it.
+**The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel, and carries the marks with it. If the user has already provided a logo, use it.
 
 **Cover up the logo.** If the design could belong to any other brand, start again.
 

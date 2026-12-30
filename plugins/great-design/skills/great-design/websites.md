@@ -6,11 +6,17 @@ For homepages, landing pages, online stores, and any other page that has to win 
 
 **Think of a unique experience that makes people look at the website and go "wow".** It should usually tie to the product or service itself, and show how incredible it is. It is the sort of thing that people share with their friends.
 
+**Describe the page as an experience before you lay it out.** If your description starts with a title, a menu and a button, it is every other website.
+
 **The layout needs an idea too.** A headline on the left, the product on the right and a button underneath is where everyone starts. If you could swap in another product and the page would still work, it is not designed for this one yet.
 
 **It should feel like someone loved making it.** Put things in it that only a person who truly cares about this product would think of.
 
 **A gallery is what you add when you do not have an idea.** Let people experience the product instead of flicking through pictures of it.
+
+**Build the whole site, not one good first screen.** Every section needs its own idea, and as much care as the top of the page.
+
+**Let the story unfold in front of people.** They should not have to click through a row of buttons or tabs to see it.
 
 **The whole page is the wow experience.** It is not a normal page with a few clever things on it. It should be unique, and feel almost unbelievable.
 
