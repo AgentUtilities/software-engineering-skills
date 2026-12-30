@@ -12,11 +12,20 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 **Before you do anything, ask yourself: "How can I make this experience as remarkable, magical, usable and unique as possible?"**
 
-Show the user these, in this order. You do not need to wait for approval.
+**Then list all the other markdown files in this skill's folder, and read everything that is relevant to your work before you start.** Read every line of each one, not only the first few, and tell the user which ones you are following.
+
+| What you are building | Read |
+| --- | --- |
+| A homepage, landing page, online store or other website | [websites.md](websites.md) |
+| A page for a physical or technical product | [websites.md](websites.md), then [product-pages.md](product-pages.md) |
+| A web app, phone app, dashboard or tool | [apps.md](apps.md) |
+| Any of these, or a component on its own | [components.md](components.md) and [animations.md](animations.md) as well |
+
+If the user only asks for a component, skip these steps. For everything else, show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
 2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
-3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what changes, and how it ends.
+3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
 4. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
@@ -128,10 +137,7 @@ If the project already has user stories, use them. If not, write the few key jou
 
 Then decide which pages the flows need. No page should feel busy, and most answer one thing, for example: "How is my business doing?" Anything else belongs in another section, a tab or a sub-navigation.
 
-**Realistically, a page should have one thing to do. Do not overload the user with decisions.** How much a page takes on depends on what you are building:
-
-- **A website, such as a home page or an online store,** often needs to solve only one problem. Drive people to do the thing that the product solves, and make the header and call to action about it. It is different if the product truly solves lots of things.
-- **A web app** commonly has a home page or dashboard that answers several questions. Users do not always need the problem or the answer written out, because graphs and tables can show it.
+**Realistically, a page should have one thing to do. Do not overload the user with decisions.** How much a page takes on depends on what you are building, so follow its file.
 
 Separate the concerns. Users will make up their own minds, and spacing and clear differences between the parts help them find what they want.
 
@@ -176,45 +182,7 @@ Design the screens from the language, the flows and the page ideas, so that each
 
 ## Make it feel alive
 
-**Animations make the application feel alive.** They are important, and should be used when changing pages, showing modals, or reacting to the user, such as button presses and hovers. A reactive page delights the user and feels responsive, which helps with overall satisfaction.
-
-There is such a thing as overuse, but animations that respond to the user's input, or signify new data, usually make sense.
-
-**Loading states are equally important,** and should be subtle and beautiful.
-
-Claude Design artboards are still pictures, so make sure that the motion is in the real build. Respect people who ask their device for less motion.
-
-## Make websites wow
-
-This is for homepages, product pages, and any other page that has to win people over.
-
-**The page should wow people, and make them want to do the thing it is built to do,** such as buy the product or get interested in it.
-
-**Think of a unique experience that makes people look at the website and go "wow".** It should usually tie to the product or service itself, and show how incredible it is. It is the sort of thing that people share with their friends.
-
-**The whole page is the wow experience.** It is not a normal page with a few clever things on it. It should be unique, and feel almost unbelievable.
-
-**Build it around one big idea: the product doing its job, in front of the visitor.** Start with how things are without it, and let them live the change as they move through the page. Do not describe it. Make it happen.
-
-**The wow should come often,** not only on the first screen. Every part of the page carries the experience forward, and it should almost feel like bliss to use.
-
-**It has to be genuinely wow, not "oh, ok".** Imagine someone seeing it for the first time. If they would nod and scroll on, push the idea further or replace it.
-
-**Storyboard the experience before you build it,** frame by frame. If the frames only show words, or something talking about the product, it is not an experience yet. Think again.
-
-**Build what the storyboard shows first, and give it the most time.** Then go through it as a visitor would, and ask again: "wow", or "oh, ok"?
-
-**Be generous with animation here.** Let the product move, react and show what it can do as people scroll and explore. If the page is just as good as a still picture, it is not finished.
-
-**On product pages, animations tend to make things feel sleek.** If the goal is to look sleek, use animations and transitions heavily to show the beauty. Do not be scared to create something new.
-
-## Make apps magical
-
-**Find the thing that people love most in the product,** the reason they open it, and give it the most remarkable experience in the app.
-
-**Think about what makes that thing special in real life, and bring that feeling to the screen.** Never leave it as just a small picture in a list.
-
-**Keep the everyday tasks around it quick and simple.** The magic belongs to the thing that people love, not to every button.
+**Almost everything needs some form of animation.** Read [animations.md](animations.md) before you plan the design, not after it is built.
 
 ## Make it clear
 
@@ -234,10 +202,8 @@ Showing what matters most right now does not mean driving the user's attention t
 Desktop, tablet and phone are different situations, not different widths. Ask what this person is looking for on this device, and give them that. On a desktop they may be planning, with the whole overview. On a phone, it is normal to reduce the content the user sees, to focus on what is important. Do not squeeze the desktop page into one long column.
 
 - **If navigation is displayed at the top, always make sure that it follows the user throughout the site and is fixed correctly.** The same goes for navigation at the bottom, unless it is a footer.
-- In web apps, prefer vertical navigation on larger screens.
 - On phones, keep navigation at the bottom, near the thumb, and avoid buttons side by side. Use a fixed position for the navigation, and sometimes for the title. Titles may or may not need it.
 - Use the whole screen, unless that hurts the experience.
-- Use fixed height pages, and always scroll the content, not the page. Do the same inside contextual components, such as dialogs, sheets and side panels. Leave this out where it would go against the other advice here.
 
 ## Design for real life
 

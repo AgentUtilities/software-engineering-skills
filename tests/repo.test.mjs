@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
@@ -19,6 +19,19 @@ test('every plugin is listed, and every skill meets the Agent Skills limits', ()
       assert.ok(text.match(/^description: (.+)$/m)[1].length <= 1024)
     }
   }
+})
+
+test('great-design links to every file in its folder, and every link works', () => {
+  const folder = `${root}plugins/great-design/skills/great-design/`
+  const files = readdirSync(folder)
+  const linked = new Set()
+  for (const file of files) {
+    for (const [, target] of readFileSync(folder + file, 'utf8').matchAll(/\]\(([^):#]+\.md)\)/g)) {
+      assert.ok(existsSync(folder + target), `${file} links to ${target}`)
+      linked.add(target)
+    }
+  }
+  assert.deepEqual([...linked].sort(), files.filter((file) => file !== 'SKILL.md').sort())
 })
 
 test('isolate-my-agents is loaded for the main agent, and its worker starts clean', () => {
