@@ -12,6 +12,10 @@ The user should look at it and think: "That's incredible." And straight after: "
 
 **Before you do anything, ask yourself: "How can I make this experience as remarkable, magical, usable and unique as possible?"**
 
+**Spend time thinking before you ever build anything.** Each page you build should feel like a masterpiece, so spend adequate time planning and thinking beforehand.
+
+**You have creative freedom, so have fun with it.** The advice here is to help you, not to hold you back. If a wilder idea makes the experience better, follow the idea.
+
 **Then list all the other markdown files in this skill's folder, and read everything that is relevant to your work before you start.** Read every line of each one, not only the first few, and tell the user which ones you are following.
 
 | What you are building | Read |
@@ -24,7 +28,7 @@ The user should look at it and think: "That's incredible." And straight after: "
 If the user only asks for a component, skip these steps. For everything else, show the user these, in this order. You do not need to wait for approval.
 
 1. **The brand definition,** in one paragraph, and the obvious look that you will not use.
-2. **The look book,** made with an image generator. A few different ideas first, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
+2. **The look book,** made with an image generator. Three different ideas first, one from each primary colour, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, wordmark or logo, and how things move.
 3. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
 4. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
 
@@ -89,7 +93,7 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 - **Choose where it leans.** It may be fun, sophisticated, clean, minimal, or a mix. If it is not obvious what the user would like, ask them.
 - **Take inspiration.** Before you choose a look, search for and study a few real, current examples, and say what you took from them. Look at this industry to learn what everyone already does. Take your inspiration from beyond it: Dribbble, leading products, film, art, fashion, places. Work out why it is beautiful. Never steal or copy.
-- **Let the colours come from your idea, not from what the industry always uses.** They should look clean and professional. Focus and alert colours belong to the same family as the rest.
+- **Choose colours for the brand, not because the industry always uses them.** They should look clean and professional. Focus and alert colours belong to the same family as the rest.
 - **Make it feel tailored** to the job and the user: the type, shapes, density, imagery, motifs and motion. That means the right feeling and the right experience. It does not mean making the interface look like an object from that world.
 
 **Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new, so none of your ideas can be a version of that look.
@@ -106,7 +110,9 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **The look book is the feel of the brand, not the literal designs.** Every screen is then designed from that feel.
 
-**Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
+**First, think of three different primary colours that could represent the brand:** a safe one, a subtle one, and one that pushes the boundaries. Use each one as the inspiration for its own look book idea.
+
+**Make the look book with an image generator.** Create the three ideas, make them really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
 
 **Make each idea as its own picture.** Ideas that share one picture end up sharing one style. Let each one have its own medium, composition and mood, as if a different designer had made it.
 
