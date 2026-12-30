@@ -108,6 +108,8 @@ If the user provides a design guideline or toolkit, follow it. Otherwise, create
 
 **Make the look book with an image generator.** Create a few ideas that are really different from each other, show them to the user with your recommendation, and build on the strongest. Do not pick a winner before you have seen them all.
 
+**Make each idea as its own picture.** Ideas that share one picture end up sharing one style. Let each one have its own medium, composition and mood, as if a different designer had made it.
+
 **Save your images for the storyboard and the page ideas.** Make each look book idea once. Do not remake one only to fix small text, because the real page will have real text.
 
 **Use a fallback only if there is no image generator, or it still does not work after you try again.** The fallback is an HTML file with real typefaces and real photos. Never generate pictures with code, such as Python or hand-written SVG.
