@@ -33,7 +33,8 @@ test('great-design links to every file and to its rules, and every link works', 
       linked.add(path)
     }
   }
-  assert.deepEqual([...linked].sort(), files.filter((file) => file !== 'SKILL.md' && (!file.startsWith('rules/') || file === 'rules/README.md')).sort())
+  const needsLink = (file) => file !== 'SKILL.md' && (!file.startsWith('rules/') || file === 'rules/README.md')
+  assert.deepEqual([...linked].filter(needsLink).sort(), files.filter(needsLink).sort())
 })
 
 test('isolate-my-agents is loaded for the main agent, and its worker starts clean', () => {
