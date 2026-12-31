@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { posix } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
@@ -21,17 +22,18 @@ test('every plugin is listed, and every skill meets the Agent Skills limits', ()
   }
 })
 
-test('great-design links to every file in its folder, and every link works', () => {
+test('great-design links to every file and to its rules, and every link works', () => {
   const folder = `${root}plugins/great-design/skills/great-design/`
-  const files = readdirSync(folder)
+  const files = readdirSync(folder, { recursive: true }).map((file) => file.replaceAll('\\', '/')).filter((file) => file.endsWith('.md'))
   const linked = new Set()
   for (const file of files) {
     for (const [, target] of readFileSync(folder + file, 'utf8').matchAll(/\]\(([^):#]+\.md)\)/g)) {
-      assert.ok(existsSync(folder + target), `${file} links to ${target}`)
-      linked.add(target)
+      const path = posix.join(posix.dirname(file), target)
+      assert.ok(existsSync(folder + path), `${file} links to ${target}`)
+      linked.add(path)
     }
   }
-  assert.deepEqual([...linked].sort(), files.filter((file) => file !== 'SKILL.md').sort())
+  assert.deepEqual([...linked].sort(), files.filter((file) => file !== 'SKILL.md' && (!file.startsWith('rules/') || file === 'rules/README.md')).sort())
 })
 
 test('isolate-my-agents is loaded for the main agent, and its worker starts clean', () => {

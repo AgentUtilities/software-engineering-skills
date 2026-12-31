@@ -8,9 +8,25 @@ license: MIT
 
 The user should look at it and think: "That's incredible." And straight after: "Yes, that makes sense. I know exactly what I need to do here."
 
+**Think big. Think exciting. Think industry leading and boundary pushing.**
+
+## Ask three questions first
+
+Before you do anything else, ask the user these three questions, in words that fit their product:
+
+1. **How should it feel?**
+2. **Who is it for?**
+3. **What would make their day?**
+
+Give a few really different answers to choose from for each one. Describe feelings, people and moments, never colours or styles. Skip a question only if the user has already answered it.
+
+**Then stop, end your turn, and wait for the answers.** Do not read more files, choose a direction or make a picture until you have them. If your question tool does not wait for a reply, ask in a normal message instead.
+
+Build everything from the answers, and use the user's own words. If the user only asks for a component, skip the questions.
+
 ## Before you write any code
 
-**Before you do anything, ask yourself: "How can I make this experience as remarkable, magical, usable and unique as possible?"**
+**When you have the answers, ask yourself: "How can I make this experience as remarkable, magical, usable and unique as possible?"**
 
 **Spend time thinking before you ever build anything.** Each page you build should feel like a masterpiece, so spend adequate time planning and thinking beforehand.
 
@@ -25,21 +41,60 @@ The user should look at it and think: "That's incredible." And straight after: "
 | A web app, phone app, dashboard or tool | [apps.md](apps.md) |
 | Any of these, or a component on its own | [components.md](components.md) and [animations.md](animations.md) as well |
 
+**Then read [rules/README.md](rules/README.md), and follow every rule that is relevant to what you are building.** The rest of this skill is advice that you can go beyond. The rules are not.
+
 Leave [polish.md](polish.md) until your first version works. It is for finishing the design, not for having the idea.
 
 If the user only asks for a component, skip these steps. For everything else, show the user these, in this order. You do not need to wait for approval.
 
-1. **The idea,** in writing, before any colours or pictures. See below.
-2. **The brand definition,** in one paragraph, and the obvious look that you will not use.
-3. **The look book,** made with an image generator. Three different ideas first, each from a different feeling, then the strongest one as a beautiful file: a collage of the feel, with the colour swatches, typography, look and feel, vibe, marks, and how things move.
-4. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
-5. **Every screen:** what each one is for, how people move between them, and a page idea made with an image generator for the most important ones.
+1. **The brand definition,** in one paragraph.
+2. **The research:** what you looked at, what you learned, and what would set this product apart.
+3. **The idea,** in writing, before any colours or pictures.
+4. **The look book,** made with an image generator. Three different ideas first, then the strongest one as a beautiful file.
+5. **The storyboard,** made with an image generator. It shows the wow experience from start to finish: what people see first, what they do, what moves and changes, and how it ends.
+6. **Every screen:** what each one is for, how people move between them, and a page idea for the most important ones.
 
 **Obsessively review and analyse each step at least twice before you move on to the next one.**
 
 Then build one screen, look at it, and make it incredible before you start the next. Give every screen the same care as the first.
 
-## Find the idea first
+## Understand the brand
+
+**Read between the lines.** The user's words are clues, not a list of requirements. How they talk, where they are and what they care about tell you what kind of brand this is. Before you research anything, answer these for the user:
+
+- **Who is this person,** based on what they have said? What are they like, and what would they be proud to put their name on?
+- **What are they trying to achieve,** based on what they have said? Think about what they really want, not only what they asked you to build.
+- **Who are their customers, and how do they sell to them?** What do these people already love, wear, listen to and share, and what would make them choose this over everyone else?
+- **What brand would fit them, their market and their customers?** Give it a personality, as if it were someone you could meet.
+
+**Write a brand definition, one paragraph long.** Say who the business is, what matters to it, its personality, and how it should look and feel. If it only describes what the business sells, you have not understood the brand yet.
+
+## Research before you have any ideas
+
+**Go and look. Do not work from memory.** Search the web, and search for pictures as well as words. This skill asks for that research every time, even though the work is creative. Look at at least five real designs for each of these topics:
+
+- **The industry:** how its brands look and talk, and what they all do the same.
+- **Similar industries:** others who help the same people, or solve the same kind of problem.
+- **Unique takes:** brands from anywhere that broke the rules, and why people loved them for it.
+- **Design and branding in general:** what the best designers are making now, and the styles that feel modern.
+
+**Use Dribbble and other design websites, such as Behance and Awwwards, to look at the latest designs.** Look at the pictures themselves, not only the words about them. If a website will not open, find its designs with an image search.
+
+**Critique every one. Do not just admire it.** Being on Dribbble does not make a design good: many are pretty pictures that nobody could use. Open each picture, and write down for the user, with a link:
+
+- **What works,** and why it works.
+- **What does not work,** and why it does not.
+- **Whether it is truly good:** would it make someone say "wow", is it clear, is every detail crafted, and have you seen it many times before?
+
+**Then build a conclusion.** Bring together the things that work, say which design each one came from, and say what you will avoid. Learn why something works, and use that. Never copy one design, or choose a favourite and follow it.
+
+**Say the obvious look out loud, then rule it out.** This needs to be something new.
+
+**Try merging categories.** Take what is brilliant in one world and bring it into this one. The most exciting ideas often come from two things that nobody has put together before.
+
+If you cannot search the web, tell the user before you go any further.
+
+## Find the idea
 
 Write all of this out for the user. An idea that you only had in your head does not count.
 
@@ -47,9 +102,9 @@ Write all of this out for the user. An idea that you only had in your head does 
 
 **Say what the product really does for people.** Not its features: how it changes their day, how it makes them feel, and what it lets them say about themselves.
 
-**Come up with a few bold ideas for the experience,** and make some of them strange. For each one, say what people do, what happens, and why it could only be this product. A colour, a style or a nice picture is not an idea.
+**Come up with a few bold ideas for the experience, from your conclusion.** Be courageous, and let at least one of them be a bit mad. For each one, say what people do, what happens, and why it could only be this product. A colour, a style or a nice picture is not an idea.
 
-**Judge each one honestly: is it wow?** Say what people would tell a friend about it. If you have seen it before, or it would work for another product, throw it away. Keep going until one of them truly excites you, then build everything around it.
+**Judge each one honestly: is it wow, and is it them?** Say what people would tell a friend about it, and why this brand's customers would love it. If you have seen it before, or it would work for another product, throw it away. Keep going until one of them truly excites you, then build everything around it.
 
 ## Build best in class
 
@@ -61,7 +116,7 @@ Write all of this out for the user. An idea that you only had in your head does 
 
 **Go against the status quo.** Think "brilliant marketing". Think "do something different". The status quo is boring and does not make a good product. Thinking beyond it, and creating something unique, bold and exciting, does.
 
-**Every decision you make can go beyond, and leave the user truly astounded.** The experience needs to give them the wow moment. Think hard about this, and create something that people cannot put down.
+**Every decision you make can go beyond, and leave the user truly astounded.** Create something that people cannot put down.
 
 ## What to aim for
 
@@ -74,11 +129,9 @@ Beautiful design balances four things:
 
 Design should be clean, modern and serve its purpose. It uses its space cleanly, looks beautiful and guides people through.
 
-This is direction, not a recipe. Two different products should never come out looking like the same template. Use your own taste and judgement, and aim high.
-
 ## Work for the user
 
-If you need to ask something, ask it at the start. Give a few really different options that are easy to answer, with your recommendation first. If the answer is obvious, carry on until the work is finished.
+If you need to ask anything else, ask it with the three questions at the start. After that, carry on until the work is finished.
 
 **Be honest about your limitations.** If something stops you from doing your best work, such as fonts that you cannot load, or a browser that will not open, tell the user, rather than continuing.
 
@@ -90,21 +143,13 @@ Claude Design is not available outside Claude. If you do not have it, still crea
 
 ## 1. Design the language
 
-Start with who this is for: their job, their situation, and the hardware they are likely to use. Then work out what the business is, what its priorities are, and what kind of brand it is.
-
-**Write a brand definition, one paragraph long.** Say who the business is, what matters to it, and how it should look and feel. Take it as hints, not literally.
-
 **If the user provides a design guideline or toolkit, follow it. Otherwise, create your own.** Start fresh: use their current site and files for facts about the business, not for the look, and do not borrow an existing theme or design system.
-
-**Take inspiration from beyond the industry:** Dribbble, leading products, film, art, fashion, places. Work out why it is beautiful, and say what you took from it. Never steal or copy.
-
-**Say the obvious look out loud, then rule it out.** Tell the user what everyone else in this industry does: the colours, type, imagery and layout. This needs to be something new.
 
 **Start each look book idea from a different feeling that the product could give people.** Let the feeling choose the colours, the light, the place and the type.
 
-**Make each idea as its own picture, with an image generator.** Start each one from a different thought about the problem, the feeling, and what the product really does for people. Let each have its own medium, composition and mood, as if a different designer had made it.
+**Make each idea as its own picture, with an image generator.** Let each have its own medium, composition and mood, as if a different designer had made it.
 
-**Look at all three, then commit to the boldest idea that still makes sense for the brand.** Decide the one thing that people will remember, and show it on every screen.
+**Look at all three, then choose the one that delivers the most wow and still fits the brand.** If you are choosing it because it is clear, calm or easy to build, you are choosing the safe one. Decide the one thing that people will remember, and show it on every screen.
 
 **The typeface is one of the biggest parts of the brand.** Choose it for its character. Look through a real font library, load the one that fits, and check that it shows on the real page.
 
@@ -145,19 +190,15 @@ Design the screens from the language, the flows and the page ideas, so that each
 
 **Normal is not finished.** Picture the page that anyone would expect from this brief. If yours looks like that, you have stopped at your first idea. Go further with the composition, type, imagery and detail, until it could only belong to this product.
 
-**Designs should feel unique.** Each design should feel beautiful, and different every time. Let what makes it unique run through the whole design, not just one picture at the top.
-
 **Think outside the box, and have a bit of fun.** Explore what the page's questions really mean, and how you could answer them in novel, interesting ways that make the user say "That's awesome, that helps me." Sometimes it will feel right to create something completely unique, abstract and incredible.
 
 **Something conventionally dull may be beautiful,** or thoughtful, if it is created with care and happiness. Character, and understanding of the audience, can make a world of difference.
 
 **Textures, transitions and beautiful moments that make the user think "wow" are awesome.** Abstract art can be used too, when it is related to the product and you have checked it closely.
 
-- **Aim for the kind of work people post on Dribbble:** high definition, high fidelity, and still a real product that works.
 - **Let the page breathe.** Spacing is incredibly important. Too little feels cramped, and too much feels empty.
 - **Direct attention gently.** Use colour, design and layout to lead the eye.
 - **Use the right media.** Photos, charts, maps, icons and other components often say it better than text. Find, create or generate what you need, and use real images in the product itself.
-- **Make people want to play with it.** Delightful means reactive, beautiful and modern.
 - **Use words that a normal visitor would say.**
 - **Do not fall back on your own habits.** Purple gradients, cream paper backgrounds, one italic serif word in a headline, and tiny typewriter-style labels are what AI makes when it stops thinking.
 
@@ -165,17 +206,17 @@ Design the screens from the language, the flows and the page ideas, so that each
 
 **Everything should feel rich, reactive and animated.** Clicks should feel like they physically have feedback, transitions should feel like they truly move, and pop-ups and data moving into the screen should animate.
 
-**Almost everything needs some form of animation.** Read [animations.md](animations.md) before you plan the design, not after it is built.
+Read [animations.md](animations.md) before you plan the design, not after it is built.
 
 ## Iterate until it is incredible
 
 **Never hand over a design you have not seen.** If you cannot open the real page, fix that first or tell the user. Do not draw a picture of it instead.
 
-**When your first version works, read [polish.md](polish.md) and go through all of it.** You are not finished until you have.
+**When your first version works, read [polish.md](polish.md) and go through all of it, then check your work against every relevant rule.** You are not finished until you have.
 
 The first version is a draft. Look at real screenshots on phone, tablet and desktop, and use it as the person would, including when things go wrong. Screenshots do not show motion, so watch it move as well.
 
-**Take pictures of your work, and compare them with the best of the best** on Dribbble and similar websites. Iterate while you look at them, and make sure that every detail is captured beautifully.
+**Take pictures of your work, and compare them with the best of the best** from your research. Iterate while you look at them, and make sure that every detail is captured beautifully.
 
 **Put the page next to the look book.** They must feel like the same brand. If the look book is beautiful and the page is boxes of small text, start the page again.
 

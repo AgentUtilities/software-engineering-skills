@@ -12,4 +12,4 @@ For web apps, phone apps, dashboards and tools.
 
 **In web apps, prefer vertical navigation on larger screens.**
 
-**Use fixed height pages, and always scroll the content, not the page.** Do the same inside contextual components, such as dialogs, sheets and side panels. Leave this out where it would go against the other advice here.
+**Use fixed height pages,** and follow the scrolling rule inside them.

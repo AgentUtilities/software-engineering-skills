@@ -8,8 +8,6 @@ For every button, card, input, menu, chart and anything else that people use. Fo
 
 **Design how a component behaves, not only how it looks.** Think about the moment before people touch it, while they use it, while they wait, and when it is done or goes wrong.
 
-**Components are a family.** They should look, move and respond like they belong to the same brand.
-
 **It should still feel good the hundredth time.** Delight must never slow people down or get in their way.
 
 ## When the user asks for one component
